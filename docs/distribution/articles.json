@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900058657701164380525719602134120",
+      "title": "Google検索のAIモードがWalletに対応｜Drive・Geminiの連携と確認方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n41aacfbdac84",
+      "published_at": "2026-11-29T13:36:04+09:00",
+      "image": "media/BK-900058657701164380525719602134120-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
+      "bk_id": "BK-900021194773196129835517699239586",
+      "title": "日本のAI法に罰則を設ける案｜ChatGPT・Claudeを使う会社員に関係すること",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n4f64ad227393",
+      "published_at": "2026-11-29T13:34:53+09:00",
+      "image": "media/BK-900021194773196129835517699239586-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
+      "bk_id": "BK-900060024216264729142279785843171",
+      "title": "Excelの数式エラー、どこを直す？ Windows版で使える説明カード",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0c1e9287cc10",
+      "published_at": "2026-11-29T13:33:33+09:00",
+      "image": "media/BK-900060024216264729142279785843171-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
       "bk_id": "BK-900037836767306621842648642103034",
       "title": "『病院には行きたくない』と言われたら｜家族が確認したい急な症状と相談先",
       "category": "",
