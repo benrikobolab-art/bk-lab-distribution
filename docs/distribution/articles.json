@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900074097919919363756730211797977",
+      "title": "Excel集計からPower BI Desktopへ｜無料で試す経営指標レポートの作り方",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nbbaee135d39d",
+      "published_at": "2026-11-29T10:03:26+09:00",
+      "image": "media/BK-900074097919919363756730211797977-a99de6526617dabc.jpg",
+      "image_sha256": "a99de6526617dabc8d495fcd7b21d6e2d47dde15532f2bc2d8a9c4a651fa74a4"
+    },
+    {
+      "bk_id": "BK-900023650829866545506466096238720",
+      "title": "Excelで在庫数と基準値を見比べるダッシュボードの作り方",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/na0d9d60eaf0e",
+      "published_at": "2026-11-29T10:02:41+09:00",
+      "image": "media/BK-900023650829866545506466096238720-9714711f65a2e3fe.jpg",
+      "image_sha256": "9714711f65a2e3fe8015a2da995b564c3054cd8b05334168eece67d9571f9ce5"
+    },
+    {
       "bk_id": "BK-900038355233492834045034577774500",
       "title": "算数の文章題で必要な数字を選ぶには｜求めるものから式を考える",
       "category": "",
