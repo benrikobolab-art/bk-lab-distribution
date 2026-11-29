@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900037836767306621842648642103034",
+      "title": "『病院には行きたくない』と言われたら｜家族が確認したい急な症状と相談先",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb19826352ff1",
+      "published_at": "2026-11-29T10:04:15+09:00",
+      "image": "media/BK-900037836767306621842648642103034-056ac5e2f39d1473.jpg",
+      "image_sha256": "056ac5e2f39d147321439fffde18b445fb1fe59126213c5decd47b6fa8033ee4"
+    },
+    {
       "bk_id": "BK-900074097919919363756730211797977",
       "title": "Excel集計からPower BI Desktopへ｜無料で試す経営指標レポートの作り方",
       "category": "",
