@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90002221403132074820251745132777",
+      "title": "PowerPointの6枚を「本編」「質問用別紙」に整理する方法｜順序とセクションの枚数を確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n4a3706e8b081",
+      "published_at": "2026-11-30T09:31:57+09:00",
+      "image": "media/BK-90002221403132074820251745132777-b96f0025ba202114.jpg",
+      "image_sha256": "b96f0025ba2021147ffaae327ac01e73f547759f7eb48d3564086de1ea8c4b46"
+    },
+    {
+      "bk_id": "BK-900019214901859056926244746595471",
+      "title": "povoの5G SAで速くなる？SIM再発行費用と切り替え前の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0a82eb7c86cd",
+      "published_at": "2026-11-30T09:30:51+09:00",
+      "image": "media/BK-900019214901859056926244746595471-c1089819a4c1979d.jpg",
+      "image_sha256": "c1089819a4c1979d62b192acb02166508b5e6b3d174e88738022828a4f91ca03"
+    },
+    {
       "bk_id": "BK-900071580525389173174513081899780",
       "title": "キャベツの選び方｜春キャベツと冬キャベツで重さの目安はどう違う？",
       "category": "",
