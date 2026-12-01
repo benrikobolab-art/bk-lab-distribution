@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900027923077515133748276966009517",
+      "title": "NVIDIAフアンCEO、12月3日に米上院で証言へ。公開公聴会で確認したい3点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6f7ccd5f8425",
+      "published_at": "2026-12-01T20:35:11+09:00",
+      "image": "media/BK-900027923077515133748276966009517-9c972aefe531bc52.jpg",
+      "image_sha256": "9c972aefe531bc5236b4dfc54675928a87a2a2ec0fbb667bdc6c4ae3427eb91e"
+    },
+    {
       "bk_id": "BK-900046661075295310230367327663960",
       "title": "ExcelとPowerPointの仕事はどう変わる？ AIと資料を共同編集する「AWS Quick」",
       "category": "",
