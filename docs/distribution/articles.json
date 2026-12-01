@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900046661075295310230367327663960",
+      "title": "ExcelとPowerPointの仕事はどう変わる？ AIと資料を共同編集する「AWS Quick」",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n5d1e49efcf6a",
+      "published_at": "2026-12-01T20:33:09+09:00",
+      "image": "media/BK-900046661075295310230367327663960-3d087d76b26c8f38.jpg",
+      "image_sha256": "3d087d76b26c8f3831f07a39c6873182376d82be8e38a76d390340f160350f5c"
+    },
+    {
       "bk_id": "BK-900033208439207845331171771460135",
       "title": "大掃除で洗剤を置いたあと、何をする？ 浴室のカビ・便器の水たまり部・縦型洗濯機の洗濯槽",
       "category": "",
