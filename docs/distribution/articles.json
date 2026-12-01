@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900044505466724135164949234211655",
+      "title": "AIの連携が止まる前に。12月に確認したいAPIの終了・自動切替チェックリスト",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb0bd31eccceb",
+      "published_at": "2026-12-01T20:37:53+09:00",
+      "image": "media/BK-900044505466724135164949234211655-51de3ff6ac6032ca.jpg",
+      "image_sha256": "51de3ff6ac6032ca1467f4c61ec4f0d2191cd348ce91b237afb99421bb40ca99"
+    },
+    {
       "bk_id": "BK-900027923077515133748276966009517",
       "title": "NVIDIAフアンCEO、12月3日に米上院で証言へ。公開公聴会で確認したい3点",
       "category": "",
