@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900012630883974793413782004334625",
+      "title": "Excelで売上総利益と売上目標達成率を見比べるダッシュボードの作り方",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n587df5ae4f4b",
+      "published_at": "2026-12-02T09:31:26+09:00",
+      "image": "media/BK-900012630883974793413782004334625-1592bd20dc157e22.jpg",
+      "image_sha256": "1592bd20dc157e2212e981c0c9b175a787117f53d6ba58b0b6fc2327bd1a09e7"
+    },
+    {
+      "bk_id": "BK-900042888513458125194966688387703",
+      "title": "Claude Duetは日本の招待制研究プレビュー対象｜利用条件とウェイトリスト参加方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/na95631442870",
+      "published_at": "2026-12-02T09:29:34+09:00",
+      "image": "media/BK-900042888513458125194966688387703-65caf2bafb928716.jpg",
+      "image_sha256": "65caf2bafb928716ed5de3f4e71e565237ef8ab2400f91f4759cd7ce4f8f8e00"
+    },
+    {
       "bk_id": "BK-900022207250678744341004191198864",
       "title": "クルマ盗難は増えている？ 2025年の全国認知件数と2026年上半期の車名別盗難台数",
       "category": "",
