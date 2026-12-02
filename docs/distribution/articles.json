@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900077501062871923893481077565599",
+      "title": "Google検索が「調べる」から「代わりに動く」へ？ 2027年以降の構想とサイト運営への影響",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n8161ae3444ae",
+      "published_at": "2026-12-03T07:51:04+09:00",
+      "image": "media/BK-900077501062871923893481077565599-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
+      "bk_id": "BK-900031778969939018840985525074316",
+      "title": "Amazonが開発AI「Ergo」の重みを公開。導入判断で見るべき3つの条件",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n4303019d97bb",
+      "published_at": "2026-12-03T07:50:52+09:00",
+      "image": "media/BK-900031778969939018840985525074316-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
+      "bk_id": "BK-900024650556820531615841707886035",
+      "title": "Microsoft 365なしでCopilotを単体購入へ。日本で申し込む前に確かめたい3点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n04864612a33d",
+      "published_at": "2026-12-03T07:50:33+09:00",
+      "image": "media/BK-900024650556820531615841707886035-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
       "bk_id": "BK-900072746650004520849701874179789",
       "title": "DeepSeekの停止テスト、保護なしで40％・ありで12％。この数字が示すこと",
       "category": "",
