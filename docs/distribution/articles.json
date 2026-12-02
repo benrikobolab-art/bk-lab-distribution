@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900072746650004520849701874179789",
+      "title": "DeepSeekの停止テスト、保護なしで40％・ありで12％。この数字が示すこと",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n1bc8a609f3f5",
+      "published_at": "2026-12-02T10:35:36+09:00",
+      "image": "media/BK-900072746650004520849701874179789-8c845e8a1804c186.jpg",
+      "image_sha256": "8c845e8a1804c1862574395031a864d3df7f1ba1c1197d016c54ea3c913a59c0"
+    },
+    {
+      "bk_id": "BK-90001580938747414395842010650663",
+      "title": "Googleの検索履歴は残す。AI学習への利用だけをオフにするには",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n7da449b6e2e9",
+      "published_at": "2026-12-02T10:35:21+09:00",
+      "image": "media/BK-90001580938747414395842010650663-d9d5c9c63d886f5c.jpg",
+      "image_sha256": "d9d5c9c63d886f5c1296cf892065571520d9cc2a5f05d307dcd7834664f9fd15"
+    },
+    {
       "bk_id": "BK-900012630883974793413782004334625",
       "title": "Excelで売上総利益と売上目標達成率を見比べるダッシュボードの作り方",
       "category": "",
