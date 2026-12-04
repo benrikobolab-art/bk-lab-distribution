@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900030143789088072447075821718636",
+      "title": "親が亡くなったらスマホを解約してはいけない？ 相続放棄の申述とauの案内を確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n95531fbea874",
+      "published_at": "2026-12-05T08:44:34+09:00",
+      "image": "media/BK-900030143789088072447075821718636-de81f5207645fa4a.jpg",
+      "image_sha256": "de81f5207645fa4a82baa9654c563f8efd6f2f85c17fe2f5d5e5169c87864ee0"
+    },
+    {
+      "bk_id": "BK-900060846157363095406806819663504",
+      "title": "防災庁は発足して何を担う？ わが家で見直したい防災の備え",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n22938f4b48f8",
+      "published_at": "2026-12-05T08:43:24+09:00",
+      "image": "media/BK-900060846157363095406806819663504-b5274ba4a83f04f4.jpg",
+      "image_sha256": "b5274ba4a83f04f41d0893cb4c463319d13c2c021da4804910cff0a3928f84c1"
+    },
+    {
+      "bk_id": "BK-900073944219582963929410385304136",
+      "title": "家族や友人に「死にたい」と言われたら｜話の聴き方と助けの求め方",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n3ba72cd2fbbf",
+      "published_at": "2026-12-05T08:42:45+09:00",
+      "image": "media/BK-900073944219582963929410385304136-b3fad981ca2f72d7.jpg",
+      "image_sha256": "b3fad981ca2f72d7feefc7e5fe79a1296b873a7ef515fa25a7220a03440eb2f4"
+    },
+    {
       "bk_id": "BK-900066833122616230898861492582229",
       "title": "ClaudeとOpenAIを自社データセンターで使う。AWSの新発表で確認したい「通信の境界」",
       "category": "",
