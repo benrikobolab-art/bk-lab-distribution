@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900032768984256102546585848942856",
+      "title": "Search ConsoleのGoogle検索向け生成AIレポート｜クリック数・表示回数・CTRの見方",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n1ba7509a9c05",
+      "published_at": "2026-12-04T14:15:46+09:00",
+      "image": "media/BK-900032768984256102546585848942856-5c3e2034450fde93.jpg",
+      "image_sha256": "5c3e2034450fde9302b190ef06ce6777d0bb4f049af3335672b0c3b7b275fd89"
+    },
+    {
+      "bk_id": "BK-900025134382020270677071464830814",
+      "title": "デジタル庁の旧問い合わせフォーム、入力情報に漏えいの可能性｜対象期間と不審な連絡への注意",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n8849ee64d908",
+      "published_at": "2026-12-04T14:14:32+09:00",
+      "image": "media/BK-900025134382020270677071464830814-f7b84e7c244fb8f5.jpg",
+      "image_sha256": "f7b84e7c244fb8f533fbf8b5cf6a67b495a0f6c3d347e0ee5b103730f47177bf"
+    },
+    {
+      "bk_id": "BK-900057760936334774279649910670202",
+      "title": "Android 17のAuracastと補聴器操作｜更新状況と対応機器の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf6ab87c189fd",
+      "published_at": "2026-12-04T14:13:46+09:00",
+      "image": "media/BK-900057760936334774279649910670202-74e8a8bd9e9cade1.jpg",
+      "image_sha256": "74e8a8bd9e9cade106baf492a8feedc4fe5b6043e6bbe1d7b54946b42cae7b89"
+    },
+    {
       "bk_id": "BK-900048106420744495433123904481899",
       "title": "LaLa Call終了で050番号は継続利用できない｜解約前に連絡先を見直す方法",
       "category": "",
