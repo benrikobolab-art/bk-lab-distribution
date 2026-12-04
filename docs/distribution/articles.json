@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900066833122616230898861492582229",
+      "title": "ClaudeとOpenAIを自社データセンターで使う。AWSの新発表で確認したい「通信の境界」",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nfeabaa2f2d99",
+      "published_at": "2026-12-05T08:32:28+09:00",
+      "image": "media/BK-900066833122616230898861492582229-a11cae385a24eeb9.jpg",
+      "image_sha256": "a11cae385a24eeb975aab93185535506c979aed468460a5b0a95ffd8235d180b"
+    },
+    {
       "bk_id": "BK-900027511980552657480493874925846",
       "title": "DeepSeek、最先端モデルの重み公開に条件。自社でAIを動かしたい人は何を見る？",
       "category": "",
