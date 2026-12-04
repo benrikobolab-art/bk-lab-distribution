@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900027893316780715637309365644056",
+      "title": "スクショした予定を入れ忘れる人へ。LINEカレンダーの「Calendar AI」は12月中旬から",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n366ba8249db9",
+      "published_at": "2026-12-05T08:31:15+09:00",
+      "image": "media/BK-900027893316780715637309365644056-886464b4ce83637e.jpg",
+      "image_sha256": "886464b4ce83637eff6fec8fa5a6715b2c0723ba48ce631abf7bc29f508a8795"
+    },
+    {
       "bk_id": "BK-900035229125502510252246411653339",
       "title": "Copilotの回答をWord・Excel・PowerPoint・PDFに。12月の提供予定で何が変わる？",
       "category": "",
