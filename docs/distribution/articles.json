@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900027511980552657480493874925846",
+      "title": "DeepSeek、最先端モデルの重み公開に条件。自社でAIを動かしたい人は何を見る？",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n521a22c398fc",
+      "published_at": "2026-12-05T08:32:19+09:00",
+      "image": "media/BK-900027511980552657480493874925846-996019b8e710417a.jpg",
+      "image_sha256": "996019b8e710417a6f2011910f4c1ddd106670bb5663f9761d7836afbd4072ff"
+    },
+    {
+      "bk_id": "BK-900033846734232158178670709045327",
+      "title": "最初の観測から13分で別の3台に。Microsoftの侵入調査から、初動の備えを点検する",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ne50c5d04da1d",
+      "published_at": "2026-12-05T08:32:11+09:00",
+      "image": "media/BK-900033846734232158178670709045327-a71c9c86fa0939de.jpg",
+      "image_sha256": "a71c9c86fa0939deed25e41b3fb019cd8917b9862ec5fd7d037786e21b070313"
+    },
+    {
+      "bk_id": "BK-90003588468848635796809012906541",
+      "title": "ClaudeがApple Watchに。無料でも使える音声会話と、予定を確認するときの注意点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n8334f04786ff",
+      "published_at": "2026-12-05T08:32:07+09:00",
+      "image": "media/BK-90003588468848635796809012906541-fdd1ee969fc898b0.jpg",
+      "image_sha256": "fdd1ee969fc898b09d0558c4b6edbce8432a3127e8cee7901f268c6322569237"
+    },
+    {
       "bk_id": "BK-900027893316780715637309365644056",
       "title": "スクショした予定を入れ忘れる人へ。LINEカレンダーの「Calendar AI」は12月中旬から",
       "category": "",
