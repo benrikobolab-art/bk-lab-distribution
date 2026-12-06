@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-1492",
+      "title": "「要再確認は2件」だけで伝わる？　PowerPointの月次報告を配る前に直す1枚",
+      "category": "AI・仕事効率化",
+      "note_url": "https://note.com/benrikobo/n/n22f8334ab685",
+      "published_at": "2026-12-06T12:50:38+09:00",
+      "image": "media/BK-1492-11c8b38b0e047db8.jpg",
+      "image_sha256": "11c8b38b0e047db80350a7b3adc92d4d2c6e630b5d4f01feacc28390af6124e5"
+    },
+    {
       "bk_id": "BK-900032412654703346249542039608208",
       "title": "代役に渡せる発表者ノート（PowerPoint無料実習）",
       "category": "",
