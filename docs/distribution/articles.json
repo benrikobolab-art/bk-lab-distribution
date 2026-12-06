@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900020693056100792494840519186322",
+      "title": "Claude Shipの観察モード｜AIと人の判断を比べる記入シート",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc823ce9d135d",
+      "published_at": "2026-12-06T10:09:06+09:00",
+      "image": "media/BK-900020693056100792494840519186322-657cc37c618dc31c.jpg",
+      "image_sha256": "657cc37c618dc31c15ebea567b696338c473ed06a47cad94e062dbcaaecce3e0"
+    },
+    {
       "bk_id": "BK-900067245029285598379618359467794",
       "title": "近畿の活断層を地図で調べる｜地域別「今後30年」の地震発生確率の読み方",
       "category": "",
