@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900067245029285598379618359467794",
+      "title": "近畿の活断層を地図で調べる｜地域別「今後30年」の地震発生確率の読み方",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n064d65eee7f8",
+      "published_at": "2026-12-06T10:04:37+09:00",
+      "image": "media/BK-900067245029285598379618359467794-48ca95ecb60cc752.jpg",
+      "image_sha256": "48ca95ecb60cc7523c69279223aee9d906f1ea8b80b0932b5a6b0e039ac3526b"
+    },
+    {
       "bk_id": "BK-900013244351406394259100498777679",
       "title": "月5万円の教育費、NISAに回せるのはいくら？ 制服代の支払日から逆算する",
       "category": "",
