@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90001219026440172475614025575127",
+      "title": "OpenAIの年換算売上、社内目標に約2割届かずと米紙報道　有料加入者1億人の先にある採算の壁",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n8a729a189d99",
+      "published_at": "2026-12-06T10:30:46+09:00",
+      "image": "media/BK-90001219026440172475614025575127-f1ddefe28d580719.jpg",
+      "image_sha256": "f1ddefe28d580719a6a8a43744e3d0c747c137a364ba410a919ed3f19e247a5e"
+    },
+    {
       "bk_id": "BK-900020693056100792494840519186322",
       "title": "Claude Shipの観察モード｜AIと人の判断を比べる記入シート",
       "category": "",
