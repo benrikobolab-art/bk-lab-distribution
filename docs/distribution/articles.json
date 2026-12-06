@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900041336819454332148497750348093",
+      "title": "高齢者の毎日の薬、減らせる？ 相談前の準備と急な中止に注意する薬の例",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n5418d4135488",
+      "published_at": "2026-12-07T07:05:07+09:00",
+      "image": "media/BK-900041336819454332148497750348093-ba59b27661658769.jpg",
+      "image_sha256": "ba59b276616587695e3a6a42bf9628b4a59817e4fc4191b44b2f7b45457e07e4"
+    },
+    {
       "bk_id": "BK-1492",
       "title": "「要再確認は2件」だけで伝わる？　PowerPointの月次報告を配る前に直す1枚",
       "category": "AI・仕事効率化",
