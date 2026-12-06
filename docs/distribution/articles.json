@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900032412654703346249542039608208",
+      "title": "代役に渡せる発表者ノート（PowerPoint無料実習）",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc38e9c37f3ba",
+      "published_at": "2026-12-06T12:39:35+09:00",
+      "image": "media/BK-900032412654703346249542039608208-f89097d01c0ced9d.jpg",
+      "image_sha256": "f89097d01c0ced9d8f935a0304b9ef93a0035097a177892cc99ba8448fd30c55"
+    },
+    {
       "bk_id": "BK-90001219026440172475614025575127",
       "title": "OpenAIの年換算売上、社内目標に約2割届かずと米紙報道　有料加入者1億人の先にある採算の壁",
       "category": "",
