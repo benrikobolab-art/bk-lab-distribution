@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900019895286798390004602204828897",
+      "title": "楽天証券のこどもNISA専用「楽天・ゼロ」4本｜信託報酬0％と別にかかる費用",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf378a5da6dab",
+      "published_at": "2026-12-07T07:10:46+09:00",
+      "image": "media/BK-900019895286798390004602204828897-da1ddf88fca021e9.jpg",
+      "image_sha256": "da1ddf88fca021e9b4ca782432feda2967f8fec961bf71ab1e3193388f5b0850"
+    },
+    {
       "bk_id": "BK-900020552538671152528120812876794",
       "title": "Gemini Notebookで資料から表のたたき台を作る｜Excelへ渡す前の確認点",
       "category": "",
