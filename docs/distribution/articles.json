@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900020552538671152528120812876794",
+      "title": "Gemini Notebookで資料から表のたたき台を作る｜Excelへ渡す前の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n016b1121736d",
+      "published_at": "2026-12-07T07:08:36+09:00",
+      "image": "media/BK-900020552538671152528120812876794-8678a6da979375f7.jpg",
+      "image_sha256": "8678a6da979375f7c3838ed39d698c670698b56f8b69b752cb89e7b0f9cbba81"
+    },
+    {
       "bk_id": "BK-900041336819454332148497750348093",
       "title": "高齢者の毎日の薬、減らせる？ 相談前の準備と急な中止に注意する薬の例",
       "category": "",
