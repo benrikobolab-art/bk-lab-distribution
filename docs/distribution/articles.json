@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900068730084561802788425531296609",
+      "title": "ChatGPTのカスタムGPTと旧音声は12月11日に終了予定。移行で残るものと確認手順",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ndc920498ad5f",
+      "published_at": "2026-12-07T13:29:48+09:00",
+      "image": "media/BK-900068730084561802788425531296609-4872188655a5ba4f.jpg",
+      "image_sha256": "4872188655a5ba4f45ccb9440a801cc5e4570fdea016c8547c63a3adbcc15576"
+    },
+    {
       "bk_id": "BK-900062702891845406406156788035773",
       "title": "YouTube、完全AI生成の楽曲をサブスク分配から除外へ。広告収益と歌声検出はどうなる？",
       "category": "",
