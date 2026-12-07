@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900067859270108086266885510001333",
+      "title": "家族が「会社に行けない」と言ったら｜声のかけ方と受診・休職の相談先",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc91d3f6ac60f",
+      "published_at": "2026-12-08T07:07:37+09:00",
+      "image": "media/BK-900067859270108086266885510001333-93d216b91d630a02.jpg",
+      "image_sha256": "93d216b91d630a02cb4ed75b287be8a0236f3ab2535ca6f96fe1f24e68ea1342"
+    },
+    {
       "bk_id": "BK-900042427502463882745542223599804",
       "title": "Excelの棚卸表で個数欄の直接入力を制限する｜0と空欄を区別して確認",
       "category": "",
