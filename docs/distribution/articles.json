@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900042427502463882745542223599804",
+      "title": "Excelの棚卸表で個数欄の直接入力を制限する｜0と空欄を区別して確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf458c3e0f125",
+      "published_at": "2026-12-07T15:08:43+09:00",
+      "image": "media/BK-900042427502463882745542223599804-e92570b53f934490.jpg",
+      "image_sha256": "e92570b53f93449021fba5e83e1bcbcbd4c72680a0b3726c31331a68902b3d72"
+    },
+    {
       "bk_id": "BK-900068730084561802788425531296609",
       "title": "ChatGPTのカスタムGPTと旧音声は12月11日に終了予定。移行で残るものと確認手順",
       "category": "",
