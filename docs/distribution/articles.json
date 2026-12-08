@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900014259744362887002476679512815",
+      "title": "月次報告のPowerPoint、どこから直す？ 資料・発表・質疑の3つの練習",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n77248f3e7475",
+      "published_at": "2026-12-08T17:34:14+09:00",
+      "image": "media/BK-900014259744362887002476679512815-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
       "bk_id": "BK-900058999791017511249530916929657",
       "title": "NVIDIA製GPU搭載のAIサーバー74台が中国に渡った疑い　日本・香港経由は8台",
       "category": "",
