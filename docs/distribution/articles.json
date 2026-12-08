@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900058999791017511249530916929657",
+      "title": "NVIDIA製GPU搭載のAIサーバー74台が中国に渡った疑い　日本・香港経由は8台",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n86bebf917546",
+      "published_at": "2026-12-08T13:05:26+09:00",
+      "image": "media/BK-900058999791017511249530916929657-6ab3024f6174bfc3.jpg",
+      "image_sha256": "6ab3024f6174bfc3a2dc303f1d6d7522e7e3f3c75ee244aa6b9f6648632f6fc2"
+    },
+    {
+      "bk_id": "BK-900067671679780218685125645385157",
+      "title": "ブリタニカがAnthropicを提訴　Claudeの学習・回答を巡り、対象モデルの破棄も求める",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0ba0c449da33",
+      "published_at": "2026-12-08T13:04:15+09:00",
+      "image": "media/BK-900067671679780218685125645385157-e3131946670a19ce.jpg",
+      "image_sha256": "e3131946670a19cee98660679e878f013b6ff71325d6a1ebbc1095f289c68ebc"
+    },
+    {
       "bk_id": "BK-900059081910566020274127949944279",
       "title": "Claudeの追加クレジットに有効期限　日本は9月10日以降の購入分が6か月",
       "category": "",
