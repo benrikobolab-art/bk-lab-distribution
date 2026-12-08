@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900058919986940138775500407358410",
+      "title": "浴室の鏡・スタンダード排水口・便器と床の境目｜LIXILの掃除手順3つ",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n4360769be90c",
+      "published_at": "2026-12-09T08:10:26+09:00",
+      "image": "media/BK-900058919986940138775500407358410-56b0994d2ffe7691.jpg",
+      "image_sha256": "56b0994d2ffe7691f237ca0bee243ca7918bf8816d2b67ddc195e235dd97c6a5"
+    },
+    {
+      "bk_id": "BK-900065923898188202997736732381563",
+      "title": "LINEのトークルームにAI「お願い」— @Agent iが調べ物・予定調整・未読要約を手伝う",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0b6720f7cbaa",
+      "published_at": "2026-12-09T08:10:24+09:00",
+      "image": "media/BK-900065923898188202997736732381563-aa3cbdb2c93200d4.jpg",
+      "image_sha256": "aa3cbdb2c93200d4ac10d767065e3c86e54daa08503525a275db38c789974aa8"
+    },
+    {
+      "bk_id": "BK-900025752126667801412600046931672",
+      "title": "飲みかけのペットボトルは何時間まで？ 35℃・24時間のカフェオレ参考試験と飲み残しの扱い",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n46890188270d",
+      "published_at": "2026-12-09T08:10:09+09:00",
+      "image": "media/BK-900025752126667801412600046931672-2abdf66a48ae55d0.jpg",
+      "image_sha256": "2abdf66a48ae55d0a69a6cf40ac39000c95dfb64d8dce0c30468dbae083b78c2"
+    },
+    {
       "bk_id": "BK-900063883545917423727593899398810",
       "title": "「Nano Banana 3」で画像編集が変わる — レイヤー分割・透明背景、メモを漫画にする「comics」も",
       "category": "",
