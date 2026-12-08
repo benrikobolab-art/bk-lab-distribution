@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900063883545917423727593899398810",
+      "title": "「Nano Banana 3」で画像編集が変わる — レイヤー分割・透明背景、メモを漫画にする「comics」も",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n11f55f161970",
+      "published_at": "2026-12-09T08:03:44+09:00",
+      "image": "media/BK-900063883545917423727593899398810-4325b3fc8ab74b0c.jpg",
+      "image_sha256": "4325b3fc8ab74b0ce644075c31d160cee519a22bc270784d75a03124fd3461f1"
+    },
+    {
       "bk_id": "BK-900014259744362887002476679512815",
       "title": "月次報告のPowerPoint、どこから直す？ 資料・発表・質疑の3つの練習",
       "category": "",
