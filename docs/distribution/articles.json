@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900078439049917303132048541452000",
+      "title": "Power BIのCopilotが見つからない？ 12月8日に変わった入口と、残る機能",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc027a56e08b0",
+      "published_at": "2026-12-09T20:52:03+09:00",
+      "image": "media/BK-900078439049917303132048541452000-1c152a4e5aa27e93.jpg",
+      "image_sha256": "1c152a4e5aa27e9307a6140385a15dfb3646fe5c687887877582638e7fbe2f4d"
+    },
+    {
       "bk_id": "BK-900044926393845204947158478840544",
       "title": "Google「Nano Banana 3」はGeminiの無料利用も対象｜利用条件と確認手順",
       "category": "",
