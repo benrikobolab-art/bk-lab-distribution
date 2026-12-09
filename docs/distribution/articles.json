@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900027119163854810010280387561108",
+      "title": "AIは人間の説得のプロを超えたのか — 8万人規模の研究が示した「速さ」の正体",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb22750e50ffc",
+      "published_at": "2026-12-10T08:16:09+09:00",
+      "image": "media/BK-900027119163854810010280387561108-e23df168cee4096b.jpg",
+      "image_sha256": "e23df168cee4096b472a9c7fe81ada54c20a46bf267ab0e92cd10ab74282e0b4"
+    },
+    {
       "bk_id": "BK-900076090342857341868519927559432",
       "title": "MOS全国一斉試験、12/13（日）が最終回 — これからは「随時試験」だけになる",
       "category": "",
