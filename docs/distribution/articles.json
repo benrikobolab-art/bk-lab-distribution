@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900076090342857341868519927559432",
+      "title": "MOS全国一斉試験、12/13（日）が最終回 — これからは「随時試験」だけになる",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n84c3e751d82c",
+      "published_at": "2026-12-10T08:08:39+09:00",
+      "image": "media/BK-900076090342857341868519927559432-fde8b2980feed76d.jpg",
+      "image_sha256": "fde8b2980feed76d85f2cb4b0c2ba6b9bb0b2e996730ba9affc5ba3beee38f74"
+    },
+    {
       "bk_id": "BK-900077947539509311151868793949616",
       "title": "Gemini Agent が仕事向けにグローバル展開 — 繰り返し作業を担う「minis」と同僚エージェント",
       "category": "",
