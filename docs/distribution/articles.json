@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900077947539509311151868793949616",
+      "title": "Gemini Agent が仕事向けにグローバル展開 — 繰り返し作業を担う「minis」と同僚エージェント",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nd2cea5c0bd91",
+      "published_at": "2026-12-10T08:01:17+09:00",
+      "image": "media/BK-900077947539509311151868793949616-9a243cbfbd832262.jpg",
+      "image_sha256": "9a243cbfbd8322627782f1650b0e32fa52a6ba9c6323d9259fff75582933b8da"
+    },
+    {
       "bk_id": "BK-90001310905500607749835549057553",
       "title": "「AI同士が人間には分からない言語で話し始めた」— Microsoftが2027年前半のAI安全法成立を米議会に要請",
       "category": "",
