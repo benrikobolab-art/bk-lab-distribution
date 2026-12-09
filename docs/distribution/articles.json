@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900063607580180747378871259605082",
+      "title": "LINEカレンダーの「Calendar AI」、2026年12月中旬から順次提供へ｜写真からの予定候補は確認して登録",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ne81634ce8eb4",
+      "published_at": "2026-12-10T07:36:10+09:00",
+      "image": "media/BK-900063607580180747378871259605082-44f50116105a7f74.jpg",
+      "image_sha256": "44f50116105a7f74b64ed227ccf6a182707938eba92ce1b0d8fd31da70793f10"
+    },
+    {
+      "bk_id": "BK-900058422937176638544304292675892",
+      "title": "マイナアプリの脆弱性を公表｜旧マイナポータルアプリが残る人の更新確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n2f5afc654ad9",
+      "published_at": "2026-12-10T07:35:31+09:00",
+      "image": "media/BK-900058422937176638544304292675892-f2fac371c6e5697f.jpg",
+      "image_sha256": "f2fac371c6e5697f25b925d14df75ca1298ae80288109e928780985ee9952345"
+    },
+    {
       "bk_id": "BK-90008902429247679669171157070066",
       "title": "MiniMax H3で10秒の日本語動画を作るのに17分49秒かかった",
       "category": "",
