@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90008902429247679669171157070066",
+      "title": "MiniMax H3で10秒の日本語動画を作るのに17分49秒かかった",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ndba69a288243",
+      "published_at": "2026-12-10T01:09:29+09:00",
+      "image": "media/BK-90008902429247679669171157070066-5d1f443613d09beb.jpg",
+      "image_sha256": "5d1f443613d09beb2556645232c86d39bf25a25cb036bfe57eed4847e11a5f9c"
+    },
+    {
       "bk_id": "BK-900078439049917303132048541452000",
       "title": "Power BIのCopilotが見つからない？ 12月8日に変わった入口と、残る機能",
       "category": "",
