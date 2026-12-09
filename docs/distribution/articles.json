@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900036976930089401634194172148103",
+      "title": "同僚が作ったAIツールを使い回せる時代へ — Anthropicが「Claude Explore」を開始",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n367314dce761",
+      "published_at": "2026-12-10T08:27:48+09:00",
+      "image": "media/BK-900036976930089401634194172148103-4d81c5c1ed4283cd.jpg",
+      "image_sha256": "4d81c5c1ed4283cd0f5ed071557e1f21a4077035406ed716dc9531013d4b5594"
+    },
+    {
       "bk_id": "BK-900027119163854810010280387561108",
       "title": "AIは人間の説得のプロを超えたのか — 8万人規模の研究が示した「速さ」の正体",
       "category": "",
