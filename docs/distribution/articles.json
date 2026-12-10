@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900062190431831873513746877656849",
+      "title": "ClaudeのApple Watch版｜無料プランの利用条件と音声会話の始め方",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n9ae97161d7ec",
+      "published_at": "2026-12-11T07:17:54+09:00",
+      "image": "media/BK-900062190431831873513746877656849-ec4b74b91118fc10.jpg",
+      "image_sha256": "ec4b74b91118fc1009e384c0721b2c81d7b5a5c0362d4b342bf82369a855697c"
+    },
+    {
       "bk_id": "BK-900036976930089401634194172148103",
       "title": "同僚が作ったAIツールを使い回せる時代へ — Anthropicが「Claude Explore」を開始",
       "category": "",
