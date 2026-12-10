@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900043929108039275974636834901836",
+      "title": "Ideogram 4.6 Dev、VRAM 12GB機で試すなら何を測る？",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc8cf146208fe",
+      "published_at": "2026-12-11T07:49:53+09:00",
+      "image": "media/BK-900043929108039275974636834901836-75075af71b62e372.jpg",
+      "image_sha256": "75075af71b62e3729cd53512c63b6f6e433e175c396e39263e43980b345bda8b"
+    },
+    {
       "bk_id": "BK-900046743594992472641469658530331",
       "title": "AIが作った月次報告HTML、Driveで見せる？ Google Sitesで公開する？",
       "category": "",
