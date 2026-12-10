@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90003848915063450742751513482425",
+      "title": "Gemini in Chromeのスキルが自動で効くようになった — 表記ルールを覚えさせてメール点検に使う",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n662a02ca0860",
+      "published_at": "2026-12-11T07:19:29+09:00",
+      "image": "media/BK-90003848915063450742751513482425-42ae5d0ddf396350.jpg",
+      "image_sha256": "42ae5d0ddf39635004642aab8d4bafd06ade3c17e7279d4dd88a7da8ba9d41f3"
+    },
+    {
+      "bk_id": "BK-900014337890842799192808415820825",
+      "title": "ゆうちょ銀行の他行宛て振込、2027年1月9〜11日は休止予定｜前後の受付例外と入金の扱い",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nd5b1ce00c5d3",
+      "published_at": "2026-12-11T07:18:50+09:00",
+      "image": "media/BK-900014337890842799192808415820825-a9eea2301cf83faa.jpg",
+      "image_sha256": "a9eea2301cf83faa271f9b7c4d4f93cd52c22ebc0dfc97d1281b41132e27f263"
+    },
+    {
+      "bk_id": "BK-900074634569975087466208602988019",
+      "title": "カスタムGPTは今日12月11日で終了 — プラグインへ移す前に確認する3つのこと",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf88c3a8c6cdb",
+      "published_at": "2026-12-11T07:18:04+09:00",
+      "image": "media/BK-900074634569975087466208602988019-de2e076d3c129151.jpg",
+      "image_sha256": "de2e076d3c1291517c5697f550407a5e2a34537dac8c7adb05005343e887a1ef"
+    },
+    {
       "bk_id": "BK-900062190431831873513746877656849",
       "title": "ClaudeのApple Watch版｜無料プランの利用条件と音声会話の始め方",
       "category": "",
