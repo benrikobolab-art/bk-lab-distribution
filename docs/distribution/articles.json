@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900046743594992472641469658530331",
+      "title": "AIが作った月次報告HTML、Driveで見せる？ Google Sitesで公開する？",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n4ab45ae8c810",
+      "published_at": "2026-12-11T07:45:07+09:00",
+      "image": "media/BK-900046743594992472641469658530331-7e0fcfe7a8efacca.jpg",
+      "image_sha256": "7e0fcfe7a8efaccaad973d0a6a17c46f09cfae98b1b867a51065fd8f060825b0"
+    },
+    {
       "bk_id": "BK-900062223640152964335503813607844",
       "title": "Claudeに「第9惑星を探して」と頼んだら準惑星候補が見つかった — 公開データから5時間弱",
       "category": "",
