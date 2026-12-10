@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900062223640152964335503813607844",
+      "title": "Claudeに「第9惑星を探して」と頼んだら準惑星候補が見つかった — 公開データから5時間弱",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n04685544c53c",
+      "published_at": "2026-12-11T07:21:03+09:00",
+      "image": "media/BK-900062223640152964335503813607844-4585aeb30f1367fa.jpg",
+      "image_sha256": "4585aeb30f1367fadc08424ffc5770e78974e9a6768b582c7017416c4485d31a"
+    },
+    {
+      "bk_id": "BK-900041099881851859325957792050835",
+      "title": "AWS Quickが文書・表計算・スライドの新機能を発表｜AIエージェントとの共同作業とプレビュー予定",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n9cac7fca7738",
+      "published_at": "2026-12-11T07:20:33+09:00",
+      "image": "media/BK-900041099881851859325957792050835-44e44daca5c8bf14.jpg",
+      "image_sha256": "44e44daca5c8bf14287315d1645cf582d558df496c44e5436cc761aeaabc11c5"
+    },
+    {
       "bk_id": "BK-90003848915063450742751513482425",
       "title": "Gemini in Chromeのスキルが自動で効くようになった — 表記ルールを覚えさせてメール点検に使う",
       "category": "",
