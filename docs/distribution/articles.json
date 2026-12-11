@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90006780720813233530382931399517",
+      "title": "えきねっと等の情報漏えい懸念はどうなった？｜JR東日本の10月15日追記と当初発表",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nec4dbf672090",
+      "published_at": "2026-12-12T08:29:50+09:00",
+      "image": "media/BK-90006780720813233530382931399517-b30c6a4256c0d8fa.jpg",
+      "image_sha256": "b30c6a4256c0d8fa0780a720a71c9c1cb53b44c340cf94ad199d409d0ff87b47"
+    },
+    {
+      "bk_id": "BK-900052118728239206014459732267769",
+      "title": "MicrosoftがAI支援と評価したISP侵入｜最初の記録から13分以内に別のサーバー3台へPHPシェル",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n2d2ef05947fa",
+      "published_at": "2026-12-12T08:29:11+09:00",
+      "image": "media/BK-900052118728239206014459732267769-924bdf8a695c197f.jpg",
+      "image_sha256": "924bdf8a695c197f3fe16062501593556690658b4d2f58232b066dd8109b54df"
+    },
+    {
       "bk_id": "BK-900010410517149789485970650395238",
       "title": "家を買い替える人へ — 3,000万円控除と住宅ローン控除は両方使えません",
       "category": "",
