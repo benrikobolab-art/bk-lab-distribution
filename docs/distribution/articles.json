@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900041802186039827640459324286217",
+      "title": "auの一部サブスク付き料金プラン、2026年12月23日に新規受付終了｜契約中の利用とNetflixパック（P）の扱い",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n8e8353df0050",
+      "published_at": "2026-12-11T21:41:23+09:00",
+      "image": "media/BK-900041802186039827640459324286217-1b16b67c982e7168.jpg",
+      "image_sha256": "1b16b67c982e7168148c7542a106810af1a47f6c83e07f849428e854a7a1b463"
+    },
+    {
       "bk_id": "BK-900043929108039275974636834901836",
       "title": "Ideogram 4.6 Dev、VRAM 12GB機で試すなら何を測る？",
       "category": "",
