@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900021215268370793944174533075818",
+      "title": "三井住友信託が住宅ローン「5年ルール」を廃止 — 真っ先に影響を受けるのはどんな人？",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6143f0972b11",
+      "published_at": "2026-12-12T04:45:06+09:00",
+      "image": "media/BK-900021215268370793944174533075818-c2ce3dd3b296e495.jpg",
+      "image_sha256": "c2ce3dd3b296e495aeac2cd1ac31389a63572c9f5f8064bd20e25425d72c13db"
+    },
+    {
       "bk_id": "BK-90008224682362805745548917156268",
       "title": "OpenAIのdotのメール機能｜To・Ccの第三者に返信する条件と確認方法",
       "category": "",
