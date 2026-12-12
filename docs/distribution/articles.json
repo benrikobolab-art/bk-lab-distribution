@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90006965406581931337535332962044",
+      "title": "「大丈夫？」より効く一言 — 体調を崩した同僚が安心して休める声かけ",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n2975f52829aa",
+      "published_at": "2026-12-13T08:20:50+09:00",
+      "image": "media/BK-90006965406581931337535332962044-82ee420bd529f141.jpg",
+      "image_sha256": "82ee420bd529f141dcde504d6b750395a2344fc57e93c1bdc476b2c754bf99b8"
+    },
+    {
       "bk_id": "BK-900036425658969561856462947869129",
       "title": "AIで作ったアイキャッチ、全部作り直さずに直せる？ Claude内のAdobe編集で変えるのは一つだけ",
       "category": "",
