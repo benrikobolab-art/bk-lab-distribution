@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900029951409859449379910427288853",
+      "title": "Excelの新規ファイル、保存先を選ぶ前にクラウドへ — Officeの「Book1」時代が終わり始めた",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6f17578a919b",
+      "published_at": "2026-12-13T07:58:46+09:00",
+      "image": "media/BK-900029951409859449379910427288853-70e0593ebf4f5481.jpg",
+      "image_sha256": "70e0593ebf4f548129107c9783bffe84dc325b9a79162f2f2d0e83e57ed255a8"
+    },
+    {
       "bk_id": "BK-900056622241934785869658082368756",
       "title": "社内FAQをAI化した後、使われないときは何を点検する？｜入口・質問・回答の確認手順",
       "category": "",
