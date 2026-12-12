@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900018263102961584474761265472984",
+      "title": "AIエージェントのスキルは持ち運べても、記憶は持ち運べない — Interoperable Context公開書簡",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n859cb946785b",
+      "published_at": "2026-12-13T08:02:09+09:00",
+      "image": "media/BK-900018263102961584474761265472984-c564122b770c76d4.jpg",
+      "image_sha256": "c564122b770c76d478053db513488ea7d7b1a005549af32eb63cc7c223649f16"
+    },
+    {
+      "bk_id": "BK-900059360021739929537581444893247",
+      "title": "イヤホンで聞く同時通訳が2秒未満に — Google翻訳のGemini 4 Live Translateを自分の耳で試す",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n64857b3b0259",
+      "published_at": "2026-12-13T08:00:26+09:00",
+      "image": "media/BK-900059360021739929537581444893247-7cf9cf1944aca903.jpg",
+      "image_sha256": "7cf9cf1944aca9038a8d914769445490aa32b501396dc0fa344acac470c78523"
+    },
+    {
       "bk_id": "BK-900029951409859449379910427288853",
       "title": "Excelの新規ファイル、保存先を選ぶ前にクラウドへ — Officeの「Book1」時代が終わり始めた",
       "category": "",
