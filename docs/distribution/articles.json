@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900036425658969561856462947869129",
+      "title": "AIで作ったアイキャッチ、全部作り直さずに直せる？ Claude内のAdobe編集で変えるのは一つだけ",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n86e4e7964c8b",
+      "published_at": "2026-12-13T08:11:42+09:00",
+      "image": "media/BK-900036425658969561856462947869129-dd695e4f6a68a860.jpg",
+      "image_sha256": "dd695e4f6a68a860d0f8d0a210613fa5975319dec976c6f6d05b9faa462fa0de"
+    },
+    {
+      "bk_id": "BK-900017150049755274801495545759723",
+      "title": "オムロンのUPSが無償交換に。対象を分けるのは製品番号の先頭7桁",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n9ff30c7f28c8",
+      "published_at": "2026-12-13T08:11:35+09:00",
+      "image": "media/BK-900017150049755274801495545759723-b5a91eec698b8acc.jpg",
+      "image_sha256": "b5a91eec698b8acc86aa08eddfaf5092bd520c725a1db7bc78fec0dd3bc7f08a"
+    },
+    {
       "bk_id": "BK-900067862004900597851526522065551",
       "title": "DeepMindのAIが電力の迂回をミリ秒で — ただしシミュレーションの中だけ",
       "category": "",
