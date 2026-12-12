@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900049873691390067199237932736086",
+      "title": "RTX 3080 TiでStrataを試した。Qwen4 35Bはどこで止まったか",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0fc238c0178d",
+      "published_at": "2026-12-12T21:56:59+09:00",
+      "image": "media/BK-900049873691390067199237932736086-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
       "bk_id": "BK-900012471936609478035311303183260",
       "title": "GPT-6.3 Astraを順次提供｜Work・Codexでモデルと利用枠を確認",
       "category": "",
