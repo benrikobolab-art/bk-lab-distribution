@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900059382011580032683080642092109",
+      "title": "AlphaFoldが細胞の配線を解読 — 予測1.5億件を無料公開",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n928aa2df67dc",
+      "published_at": "2026-12-12T10:16:44+09:00",
+      "image": "media/BK-900059382011580032683080642092109-9fb516f0cd4e86ad.jpg",
+      "image_sha256": "9fb516f0cd4e86ad6815ccb09e1ea216c779bc282cf531b65c22ffca5fc402f0"
+    },
+    {
+      "bk_id": "BK-900011327088806048360040919212843",
+      "title": "声で聞いて、画面で確認する — Google検索のSearch Liveに手順と比較が表示されるようになった",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc89e0116c9fb",
+      "published_at": "2026-12-12T10:14:59+09:00",
+      "image": "media/BK-900011327088806048360040919212843-e1f46012205bf4de.jpg",
+      "image_sha256": "e1f46012205bf4de51a2c2cb24672e6d5ec1195b4fb74a68841f2023e2240388"
+    },
+    {
       "bk_id": "BK-900046811568535135409453212354726",
       "title": "GitHub CopilotアプリでExcel・PowerPointが開けるようになった — ただしAIに直させるには別のライセンスが要る",
       "category": "",
