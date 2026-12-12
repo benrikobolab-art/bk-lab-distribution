@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900032186535681697138308035962554",
+      "title": "AIが自分でソフトを書いた — 専門家水準のタンパク質構造解析",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n31eb37b3099e",
+      "published_at": "2026-12-12T10:18:28+09:00",
+      "image": "media/BK-900032186535681697138308035962554-b9b050c0f2ae2c52.jpg",
+      "image_sha256": "b9b050c0f2ae2c52fc2251a62935b041f176e09f608abfc8b118d2d177da9130"
+    },
+    {
       "bk_id": "BK-900059382011580032683080642092109",
       "title": "AlphaFoldが細胞の配線を解読 — 予測1.5億件を無料公開",
       "category": "",
