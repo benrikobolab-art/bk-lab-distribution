@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900056622241934785869658082368756",
+      "title": "社内FAQをAI化した後、使われないときは何を点検する？｜入口・質問・回答の確認手順",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n4f21fd836273",
+      "published_at": "2026-12-13T07:41:58+09:00",
+      "image": "media/BK-900056622241934785869658082368756-97bf4e76938ff548.jpg",
+      "image_sha256": "97bf4e76938ff5488fdeb2b59c6625dde399ab3448f1229f87e5d24e77cd571b"
+    },
+    {
+      "bk_id": "BK-900021409976845010005793527293479",
+      "title": "AIで作るi-Reporterの点検表｜空欄・境界値・NGの公開前テスト設計",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nfceb1b9e5ddb",
+      "published_at": "2026-12-13T07:40:41+09:00",
+      "image": "media/BK-900021409976845010005793527293479-f1346eafa111596f.jpg",
+      "image_sha256": "f1346eafa111596f4c29efeb7e4edb3b7fe5eeb42f2deca6c75a7cc59dc21f6c"
+    },
+    {
       "bk_id": "BK-900049873691390067199237932736086",
       "title": "RTX 3080 TiでStrataを試した。Qwen4 35Bはどこで止まったか",
       "category": "",
