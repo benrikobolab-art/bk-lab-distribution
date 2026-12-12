@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900067862004900597851526522065551",
+      "title": "DeepMindのAIが電力の迂回をミリ秒で — ただしシミュレーションの中だけ",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf8de738788e5",
+      "published_at": "2026-12-13T08:03:31+09:00",
+      "image": "media/BK-900067862004900597851526522065551-e5e4faf0570c9a93.jpg",
+      "image_sha256": "e5e4faf0570c9a9356bdf4bfb61b9944abe371341c265c0117750019e507391c"
+    },
+    {
       "bk_id": "BK-900018263102961584474761265472984",
       "title": "AIエージェントのスキルは持ち運べても、記憶は持ち運べない — Interoperable Context公開書簡",
       "category": "",
