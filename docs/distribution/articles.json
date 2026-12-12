@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900035601467006364787868712774783",
+      "title": "子ども医療費の受給者証、紙はまだ持っていく？ 受診前の2つの確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc227183ae3a5",
+      "published_at": "2026-12-12T15:28:59+09:00",
+      "image": "media/BK-900035601467006364787868712774783-1eaccfc49f2a32cd.jpg",
+      "image_sha256": "1eaccfc49f2a32cdaed34d2cbda7331aa9181a446644b492c21417b50f94505e"
+    },
+    {
+      "bk_id": "BK-900017199424039641587326597449880",
+      "title": "GPT-6.3 Astraで作業時間は測れる？ 20秒の動画で確かめる方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf3e1b82e6392",
+      "published_at": "2026-12-12T15:28:38+09:00",
+      "image": "media/BK-900017199424039641587326597449880-9864101d547b7aa3.jpg",
+      "image_sha256": "9864101d547b7aa3a8b70eaa7e235b65b480704a2d622a4836bb6b91f3bcbc94"
+    },
+    {
       "bk_id": "BK-900065715893198932048981868506925",
       "title": "その画像、AI製？ GoogleのSynthID Detectorが来歴情報C2PAも一緒に確認できるようになった",
       "category": "",
