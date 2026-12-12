@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900065715893198932048981868506925",
+      "title": "その画像、AI製？ GoogleのSynthID Detectorが来歴情報C2PAも一緒に確認できるようになった",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n52704ddc8fc6",
+      "published_at": "2026-12-12T10:20:24+09:00",
+      "image": "media/BK-900065715893198932048981868506925-6bb750767eaeba47.jpg",
+      "image_sha256": "6bb750767eaeba4747725fe1505fc0f9bc1b973b729f52042186e6e4ce55d404"
+    },
+    {
       "bk_id": "BK-900032186535681697138308035962554",
       "title": "AIが自分でソフトを書いた — 専門家水準のタンパク質構造解析",
       "category": "",
