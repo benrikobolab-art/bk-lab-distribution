@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900046811568535135409453212354726",
+      "title": "GitHub CopilotアプリでExcel・PowerPointが開けるようになった — ただしAIに直させるには別のライセンスが要る",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nfc17ca275aaf",
+      "published_at": "2026-12-12T10:13:26+09:00",
+      "image": "media/BK-900046811568535135409453212354726-c0c8c9ae211bed76.jpg",
+      "image_sha256": "c0c8c9ae211bed765a5d50bc5a0fb36510bce6542152b00a65983e72238c630a"
+    },
+    {
       "bk_id": "BK-900042353720769163747242349831059",
       "title": "旧ジュニアNISAの保有商品はどうなる？非課税期間・全額払出し・口座の自動廃止と移管",
       "category": "",
