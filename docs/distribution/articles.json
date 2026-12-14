@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900026155937706230720993324602585",
+      "title": "Mozillaが3週間でFirefoxのバグ146件 — AIがファジングを担う分業",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0a96ba8ea868",
+      "published_at": "2026-12-14T09:06:49+09:00",
+      "image": "media/BK-900026155937706230720993324602585-617c0a8d2b5a1b46.jpg",
+      "image_sha256": "617c0a8d2b5a1b46691df0feed38dc272f9ea70084b9ae807d33d01bf856a543"
+    },
+    {
+      "bk_id": "BK-900076098049003379590094902270300",
+      "title": "ChatGPT 1回の質問の水はごま粒ほど — でも発電分を入れると小さじ5分の1",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6c408a42bed0",
+      "published_at": "2026-12-14T09:05:51+09:00",
+      "image": "media/BK-900076098049003379590094902270300-3a562352dcd39045.jpg",
+      "image_sha256": "3a562352dcd39045e57863486fad0704382024c9b3b8ef159bcda85d500cf7ea"
+    },
+    {
+      "bk_id": "BK-900072194038899051992781494277933",
+      "title": "Gemini Live、話しながら打てるようになった — ただし開き方で旧画面のまま",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nbcdbe0b59049",
+      "published_at": "2026-12-14T09:05:02+09:00",
+      "image": "media/BK-900072194038899051992781494277933-37eac89ccccacb0a.jpg",
+      "image_sha256": "37eac89ccccacb0a58036d2f01b1d6a76843b5a81bdaf8587354b21341308f3d"
+    },
+    {
       "bk_id": "BK-900025990261460721002643527556908",
       "title": "Outlookは開かなくても危ない？ 年内最後のOffice更新、休み前にビルド番号で確かめる",
       "category": "",
