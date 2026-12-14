@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900040765532074864709040327177245",
+      "title": "ASP.NETの緊急脆弱性CVE-2026-142748｜.NET Framework更新と確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n62233e547c69",
+      "published_at": "2026-12-14T09:31:34+09:00",
+      "image": "media/BK-900040765532074864709040327177245-0351ea637382d639.jpg",
+      "image_sha256": "0351ea637382d639977ab97cd2ec63d54684d3f032be7401940bdf892ff6ea6a"
+    },
+    {
+      "bk_id": "BK-90008310369236113775342745673998",
+      "title": "Googleスプレッドシートのキャンバスが日本語対応｜棚卸表の「0」と空欄を元データで確認する手順",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n418cfcf9b711",
+      "published_at": "2026-12-14T09:30:56+09:00",
+      "image": "media/BK-90008310369236113775342745673998-7fd9e5335bf8b19e.jpg",
+      "image_sha256": "7fd9e5335bf8b19eef3d34543bf40c70b1eee6ea49331349f396b0b06dcfad1c"
+    },
+    {
       "bk_id": "BK-900026155937706230720993324602585",
       "title": "Mozillaが3週間でFirefoxのバグ146件 — AIがファジングを担う分業",
       "category": "",
