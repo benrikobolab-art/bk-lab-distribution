@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900025990261460721002643527556908",
+      "title": "Outlookは開かなくても危ない？ 年内最後のOffice更新、休み前にビルド番号で確かめる",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb22ff3a1a396",
+      "published_at": "2026-12-14T09:04:10+09:00",
+      "image": "media/BK-900025990261460721002643527556908-f32c470185ac565f.jpg",
+      "image_sha256": "f32c470185ac565f4f3f83b5a48afd219df380123c366f9724dab7be1ab04cc0"
+    },
+    {
+      "bk_id": "BK-900061660795943045488693047365586",
+      "title": "iDeCo上限が月6.2万円に上がっても、掛金は自動で増えない — 12月分から変えるなら手続き期限を確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n8a51e60e23bb",
+      "published_at": "2026-12-14T09:03:17+09:00",
+      "image": "media/BK-900061660795943045488693047365586-d9c6eb59af72f4a5.jpg",
+      "image_sha256": "d9c6eb59af72f4a57b273a2b6fe65765cdaad58547449640e5d99cecade43912"
+    },
+    {
       "bk_id": "BK-900078140449999318552187033494242",
       "title": "「今日中に」と頼まれたら何を確認する？上司の指示を受けるときの期限・優先度・数字",
       "category": "",
