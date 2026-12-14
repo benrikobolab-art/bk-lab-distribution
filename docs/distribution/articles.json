@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900079787857852595335112836064",
+      "title": "別資料のスライドを貼るとき｜PowerPointでコピー元と貼り付け先、どちらのテーマを使う？",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n83f9a4e7bf8e",
+      "published_at": "2026-12-14T09:34:11+09:00",
+      "image": "media/BK-900079787857852595335112836064-7bee91cc70565a1d.jpg",
+      "image_sha256": "7bee91cc70565a1d9d65d1d71283785c077a75300ec8f223546953d2e9cf9fbb"
+    },
+    {
+      "bk_id": "BK-900031474540705928384280409650906",
+      "title": "LINEヤフーが公表した2つの外部送信｜Yahoo!メールのウィジェットと9アプリの対象条件",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n3edac184f378",
+      "published_at": "2026-12-14T09:32:47+09:00",
+      "image": "media/BK-900031474540705928384280409650906-c7a52b41cbd9c3ba.jpg",
+      "image_sha256": "c7a52b41cbd9c3ba39d7791e7ceae66f15cc3e94a64e6e7a3dfb9aede12f93cd"
+    },
+    {
       "bk_id": "BK-900040765532074864709040327177245",
       "title": "ASP.NETの緊急脆弱性CVE-2026-142748｜.NET Framework更新と確認点",
       "category": "",
