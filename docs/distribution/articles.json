@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900041571611762424408771251480104",
+      "title": "Power BIのCopilotが見つからない？ 2026年12月8日の既定設定変更と、残るレポート内ペイン",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n4fd38f3ad7b4",
+      "published_at": "2026-12-15T09:36:14+09:00",
+      "image": "media/BK-900041571611762424408771251480104-3145c4603dd5f834.jpg",
+      "image_sha256": "3145c4603dd5f834adc42ea713b6e78f7f8acfce818fd45773a99cdc214e7768"
+    },
+    {
+      "bk_id": "BK-900070534553095925213272963028028",
+      "title": "「とりあえずChatGPT使って」の次に決める3つのこと｜業務・練習時間・利用ルール",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n897caee5af9e",
+      "published_at": "2026-12-15T09:34:21+09:00",
+      "image": "media/BK-900070534553095925213272963028028-b35d76c7ee50bcc3.jpg",
+      "image_sha256": "b35d76c7ee50bcc377b62baeac7ef666e914d6051e474698d31bc24a837e9cf5"
+    },
+    {
       "bk_id": "BK-90005365787845042264849379159888",
       "title": "管理職向け｜部下の改善提案を聞き、検討し、理由を返す手順",
       "category": "",
