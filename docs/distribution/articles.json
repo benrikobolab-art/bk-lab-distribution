@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900035721539651633090205099461315",
+      "title": "スマホは手元にあるのに、電話番号が盗まれる。知らないと怖い「SIMスワップ詐欺」と今すぐできる7つの対策",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nd8a65e85fa61",
+      "published_at": "2026-12-16T03:05:10+09:00",
+      "image": "media/BK-900035721539651633090205099461315-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
       "bk_id": "BK-9000226638080358980859313130370",
       "title": "ChatGPTのChatとWorkが統合へ｜Codexとの共有利用枠とリセット時刻の確認点",
       "category": "",
