@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900045697111432022684280728134010",
+      "title": "ChatGPT「Skydive」は声でPCを操作する — 速さの代償は週5時間で尽きる枠",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n21de435dadf7",
+      "published_at": "2026-12-15T09:21:00+09:00",
+      "image": "media/BK-900045697111432022684280728134010-3ee119fa5d44ef07.jpg",
+      "image_sha256": "3ee119fa5d44ef072b810a234f11201c82f382e1d929d6b9010bc000b20d3590"
+    },
+    {
       "bk_id": "BK-900079787857852595335112836064",
       "title": "別資料のスライドを貼るとき｜PowerPointでコピー元と貼り付け先、どちらのテーマを使う？",
       "category": "",
