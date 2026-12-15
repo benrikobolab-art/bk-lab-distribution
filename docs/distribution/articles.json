@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900022417861604178702743262536291",
+      "title": "Gemini Notebookの利用指標で何が分かる？ 仕事の負担は業務記録と照らして確かめる",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc0b84bee3ef4",
+      "published_at": "2026-12-16T06:52:49+09:00",
+      "image": "media/BK-900022417861604178702743262536291-1e9a492d6719f636.jpg",
+      "image_sha256": "1e9a492d6719f6363f25cbb5ac121eae9afc751b3e43b922f50b8f23f428e331"
+    },
+    {
+      "bk_id": "BK-90007158755917347665477056790400",
+      "title": "Googleフォトの2026年振り返り、世界向けに順次提供｜Androidでの表示場所と確認条件",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n09ab195c66b0",
+      "published_at": "2026-12-16T06:51:56+09:00",
+      "image": "media/BK-90007158755917347665477056790400-0cc30f15af9877af.jpg",
+      "image_sha256": "0cc30f15af9877afa61ab023cebf2c0bc15eaf127fa47603441f476b8c04ee00"
+    },
+    {
       "bk_id": "BK-900035721539651633090205099461315",
       "title": "スマホは手元にあるのに、電話番号が盗まれる。知らないと怖い「SIMスワップ詐欺」と今すぐできる7つの対策",
       "category": "",
