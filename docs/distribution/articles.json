@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90005365787845042264849379159888",
+      "title": "管理職向け｜部下の改善提案を聞き、検討し、理由を返す手順",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n1aaf18e8567f",
+      "published_at": "2026-12-15T09:33:14+09:00",
+      "image": "media/BK-90005365787845042264849379159888-a3eb918aaf0a5eaf.jpg",
+      "image_sha256": "a3eb918aaf0a5eaf30769e2a44fca934e137d3694b72cd660559a156a428b801"
+    },
+    {
       "bk_id": "BK-900045697111432022684280728134010",
       "title": "ChatGPT「Skydive」は声でPCを操作する — 速さの代償は週5時間で尽きる枠",
       "category": "",
