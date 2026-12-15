@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-9000226638080358980859313130370",
+      "title": "ChatGPTのChatとWorkが統合へ｜Codexとの共有利用枠とリセット時刻の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6aa101482d33",
+      "published_at": "2026-12-15T12:57:09+09:00",
+      "image": "media/BK-9000226638080358980859313130370-8d6472a1adacc8d6.jpg",
+      "image_sha256": "8d6472a1adacc8d6bee09d76eac89ce080c9049ea87033fa5052c2a54cffa480"
+    },
+    {
       "bk_id": "BK-900025057275036760316533268943871",
       "title": "マイナポータルに入れたのに、電子申請できない？ 年末に確認したい「もう一つの証明書」",
       "category": "",
