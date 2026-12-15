@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90002936662030164281835411829446",
+      "title": "月次報告HTMLをDriveで見せるか、Google Sitesで公開・共有するか｜機能と閲覧範囲の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf97d755e174e",
+      "published_at": "2026-12-16T07:33:03+09:00",
+      "image": "media/BK-90002936662030164281835411829446-79f269dea5721b0e.jpg",
+      "image_sha256": "79f269dea5721b0e1df1fd8d272c7e15359ac5ef09d477fec4462c268d001557"
+    },
+    {
       "bk_id": "BK-900066117365150786594957463556979",
       "title": "iOS 27.3とiPadOS 27.3が公開｜対象機種とセキュリティ修正",
       "category": "",
