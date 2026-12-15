@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900025057275036760316533268943871",
+      "title": "マイナポータルに入れたのに、電子申請できない？ 年末に確認したい「もう一つの証明書」",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0badce0cc1bb",
+      "published_at": "2026-12-15T10:09:40+09:00",
+      "image": "media/BK-900025057275036760316533268943871-b643dea2c37d8261.jpg",
+      "image_sha256": "b643dea2c37d8261587fff8da09b95600b8bfe5e350f203bc2bbcae176b67c63"
+    },
+    {
       "bk_id": "BK-900041571611762424408771251480104",
       "title": "Power BIのCopilotが見つからない？ 2026年12月8日の既定設定変更と、残るレポート内ペイン",
       "category": "",
