@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900066117365150786594957463556979",
+      "title": "iOS 27.3とiPadOS 27.3が公開｜対象機種とセキュリティ修正",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n218389350642",
+      "published_at": "2026-12-16T06:55:42+09:00",
+      "image": "media/BK-900066117365150786594957463556979-bd3fe3316b77917e.jpg",
+      "image_sha256": "bd3fe3316b77917ec4a3b683f49f9dfdcdd56ae3bab8f0fff1827614202617bf"
+    },
+    {
+      "bk_id": "BK-900024989916121036773539915812391",
+      "title": "外務省への不正アクセス｜個人情報約3,600件に漏えいの可能性と注意点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n3977a56ac063",
+      "published_at": "2026-12-16T06:54:27+09:00",
+      "image": "media/BK-900024989916121036773539915812391-0b17c041cd5e6b28.jpg",
+      "image_sha256": "0b17c041cd5e6b2885bcdba3359442d6ee20d745c03919763a7e4e0aedf9f8c2"
+    },
+    {
       "bk_id": "BK-900022417861604178702743262536291",
       "title": "Gemini Notebookの利用指標で何が分かる？ 仕事の負担は業務記録と照らして確かめる",
       "category": "",
