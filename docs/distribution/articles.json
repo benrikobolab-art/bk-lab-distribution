@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900049299618285887742739243192269",
+      "title": "MuseがWindowsでも使えるように — PCのファイル編集とアプリ操作は、許可を分けて渡すのが安全",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc43ab5d26a2b",
+      "published_at": "2026-12-17T08:33:47+09:00",
+      "image": "media/BK-900049299618285887742739243192269-cfc8ffbbbea53b13.jpg",
+      "image_sha256": "cfc8ffbbbea53b13feffe2da2fcabadf723d99ba7bc8d7caed0ef16050ee0a0a"
+    },
+    {
       "bk_id": "BK-900026917391936383463673799849228",
       "title": "ClaudeのDispatch終了で月曜の週報はどうなる？ 定期タスクの確認方法",
       "category": "",
