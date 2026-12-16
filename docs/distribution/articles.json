@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90009107592823352708080923532176",
+      "title": "Google Workspaceのチーム用miniにDriveフォルダを共有する前に｜中身と権限の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nd9d4a74aedd8",
+      "published_at": "2026-12-17T08:25:34+09:00",
+      "image": "media/BK-90009107592823352708080923532176-639911866ab5ddb1.jpg",
+      "image_sha256": "639911866ab5ddb14eab59bb5b63ea07b8880280204048750e690b5cf2ef798b"
+    },
+    {
       "bk_id": "BK-900029783024705753385082218482836",
       "title": "AWS AI FactoriesでClaudeとOpenAIモデルを自社データセンター内で推論｜AWS管理の提供方式と導入前の確認点",
       "category": "",
