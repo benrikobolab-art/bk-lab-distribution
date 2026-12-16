@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900033246614539255795658094871408",
+      "title": "Gemini Liveが通話終了後もタスクを継続へ｜Android・iOSで順次提供、利用条件も確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n5c1897c4ea41",
+      "published_at": "2026-12-16T20:15:03+09:00",
+      "image": "media/BK-900033246614539255795658094871408-05e648163ccd83cd.jpg",
+      "image_sha256": "05e648163ccd83cdbb381994dd5afd3ea09088529764d22937299179de37bad9"
+    },
+    {
       "bk_id": "BK-900067606796356684911922481417870",
       "title": "Claudeに頼むだけでスマホのホーム画面ウィジェットが作れる — ただし有料プランのベータ、更新は15〜60分ごと",
       "category": "",
