@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900048537179626339346186735603596",
+      "title": "Google AI Studioで無料公開できるアプリが2個から10個に — データ確認とアクセス解析も同じ画面で",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6a758236ddf2",
+      "published_at": "2026-12-17T08:38:22+09:00",
+      "image": "media/BK-900048537179626339346186735603596-250612b2dde2553e.jpg",
+      "image_sha256": "250612b2dde2553e563342754495a9455701ea2f276a0c5e2779ccd5abd5ba73"
+    },
+    {
+      "bk_id": "BK-900028638118081628766011841130524",
+      "title": "Google Flowのエージェントが60秒動画を丸ごと作る — ただし今はUltra限定、一般展開は2027年初め",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n5cba63bc842c",
+      "published_at": "2026-12-17T08:36:17+09:00",
+      "image": "media/BK-900028638118081628766011841130524-21eb595ceb78cebc.jpg",
+      "image_sha256": "21eb595ceb78cebc793442b82f29adb201439b360c016837f7fe96b9f208a1f0"
+    },
+    {
       "bk_id": "BK-900049299618285887742739243192269",
       "title": "MuseがWindowsでも使えるように — PCのファイル編集とアプリ操作は、許可を分けて渡すのが安全",
       "category": "",
