@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900046333672922594728963272820450",
+      "title": "LINEカレンダーの「Calendar AI」｜写真はどこまで送られる？iOS版の自動解析の条件",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb0ebbc9db88f",
+      "published_at": "2026-12-17T08:19:01+09:00",
+      "image": "media/BK-900046333672922594728963272820450-5d4f659805f6bdaa.jpg",
+      "image_sha256": "5d4f659805f6bdaafc193b19fdcfb8e56cd6a2eadea6af0af7d97117a38539af"
+    },
+    {
+      "bk_id": "BK-900071052659123310089718019497538",
+      "title": "魚津市で署名用電子証明書が意図せず失効｜ログインできても転出届などに影響",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n1914e2ac1e12",
+      "published_at": "2026-12-17T08:18:18+09:00",
+      "image": "media/BK-900071052659123310089718019497538-bb479bd2c654c069.jpg",
+      "image_sha256": "bb479bd2c654c069b9c11541b8a3b72754df1e2a144f75591f9c1d2ae4824475"
+    },
+    {
       "bk_id": "BK-900033246614539255795658094871408",
       "title": "Gemini Liveが通話終了後もタスクを継続へ｜Android・iOSで順次提供、利用条件も確認",
       "category": "",
