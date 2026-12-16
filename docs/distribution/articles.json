@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900029783024705753385082218482836",
+      "title": "AWS AI FactoriesでClaudeとOpenAIモデルを自社データセンター内で推論｜AWS管理の提供方式と導入前の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n1f5dea7db815",
+      "published_at": "2026-12-17T08:21:35+09:00",
+      "image": "media/BK-900029783024705753385082218482836-bc488e5f9dedc184.jpg",
+      "image_sha256": "bc488e5f9dedc184442d951fc9d0e905705bb685627f351734d6fa4eecfbc14c"
+    },
+    {
       "bk_id": "BK-900046333672922594728963272820450",
       "title": "LINEカレンダーの「Calendar AI」｜写真はどこまで送られる？iOS版の自動解析の条件",
       "category": "",
