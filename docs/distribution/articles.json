@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900026917391936383463673799849228",
+      "title": "ClaudeのDispatch終了で月曜の週報はどうなる？ 定期タスクの確認方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nbe1c57e556b2",
+      "published_at": "2026-12-17T08:25:56+09:00",
+      "image": "media/BK-900026917391936383463673799849228-4dc3815edd9b9734.jpg",
+      "image_sha256": "4dc3815edd9b97349591c3c6d3e336151bc06d2bce89ef5ebc360754e68e0474"
+    },
+    {
       "bk_id": "BK-90009107592823352708080923532176",
       "title": "Google Workspaceのチーム用miniにDriveフォルダを共有する前に｜中身と権限の確認点",
       "category": "",
