@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900043738250401824938051302998441",
+      "title": "家事・ベビーシッターで年最大10万円、EVは重さで課税 — 2027年度税制改正大綱、始まるのは2028年",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb5354a05cbe2",
+      "published_at": "2026-12-20T08:56:13+09:00",
+      "image": "media/BK-900043738250401824938051302998441-39f7d12ee299012a.jpg",
+      "image_sha256": "39f7d12ee299012a5d7a1f7415c7f72ae3f9d14aaa235f1401b0d69cca55911e"
+    },
+    {
+      "bk_id": "BK-900018607328611390420527163374797",
+      "title": "Claudeがログインまで担う時代 — PIN・APIキーは専用フォーム、認証コードは承認制、保存ログインは米国ベータ",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc0b977111631",
+      "published_at": "2026-12-20T08:55:16+09:00",
+      "image": "media/BK-900018607328611390420527163374797-c9ab5eb54ed7aa1a.jpg",
+      "image_sha256": "c9ab5eb54ed7aa1ad033f83b95a208b263b60ad17b3b3c1079e04c3901b25fe6"
+    },
+    {
       "bk_id": "BK-900064510114609015587752779834167",
       "title": "Gemini Heliumは無料でも自動で回ってくる — Docs・Sheets・Slidesへの展開は15日超の順次提供",
       "category": "",
