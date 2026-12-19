@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900064510114609015587752779834167",
+      "title": "Gemini Heliumは無料でも自動で回ってくる — Docs・Sheets・Slidesへの展開は15日超の順次提供",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0eb7ed2339f8",
+      "published_at": "2026-12-20T08:54:01+09:00",
+      "image": "media/BK-900064510114609015587752779834167-ca6a20d082105c4a.jpg",
+      "image_sha256": "ca6a20d082105c4a22adf3efece7b6241cb6740488ef96d71e2dc45c63cda52d"
+    },
+    {
       "bk_id": "BK-900021328956728114449110293619454",
       "title": "ChatGPTの「Skydive」がWindowsに対応｜使い始め方と対象プランを確認",
       "category": "",
