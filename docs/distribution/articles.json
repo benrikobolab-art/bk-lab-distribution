@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900021328956728114449110293619454",
+      "title": "ChatGPTの「Skydive」がWindowsに対応｜使い始め方と対象プランを確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n248c2862eaf6",
+      "published_at": "2026-12-20T08:42:18+09:00",
+      "image": "media/BK-900021328956728114449110293619454-b0eb0af01d6ba1a5.jpg",
+      "image_sha256": "b0eb0af01d6ba1a58bddbe6b30ecaf043c9972baf4f911b28d96e3c83892fff7"
+    },
+    {
+      "bk_id": "BK-900062531064034553846540908197113",
+      "title": "JR東日本、2027年3月13日にSuicaの6エリアを統合へ｜エリア間の乗車はどう変わる？",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n116f683d7dd8",
+      "published_at": "2026-12-20T08:41:13+09:00",
+      "image": "media/BK-900062531064034553846540908197113-790de84c1cfd485d.jpg",
+      "image_sha256": "790de84c1cfd485d6481b9553ce50fa09a66070fcdd79444003aa62a9904d673"
+    },
+    {
       "bk_id": "BK-900042794760964748087526858915529",
       "title": "auの一部料金プランが12月23日で新規受付終了へ｜家族に聞く3つの質問と問い合わせ文例",
       "category": "",
