@@ -2,6 +2,168 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900063977295975546270096347241499",
+      "title": "「30」だけでは、分か件か分からない。Zoom My Notesで板書写真と要約を照らし合わせる方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n8949a1f6c381",
+      "published_at": "2026-12-19T09:13:56+09:00",
+      "image": "media/BK-900063977295975546270096347241499-540e7e5b1dc88309.jpg",
+      "image_sha256": "540e7e5b1dc88309f3fb00592719fc5ac47b2a4c42d146692525be7206b8ef81"
+    },
+    {
+      "bk_id": "BK-900069600302088638538160764856901",
+      "title": "オムロンのUPS「BZ50LT2／BZ35LT2」の一部を無償交換｜型式と製品番号の先頭7桁で対象を確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nfc5a7c4623df",
+      "published_at": "2026-12-19T09:13:19+09:00",
+      "image": "media/BK-900069600302088638538160764856901-abd494da0c898d0f.jpg",
+      "image_sha256": "abd494da0c898d0f57b86ff5aebd9f19510f9068ed845197efc8f04b5a0ba59b"
+    },
+    {
+      "bk_id": "BK-900010788668518590804208411857459",
+      "title": "修正公開から数時間でNASAなど約80機関へ — AIを使う攻撃者が突いたMicrosoft IISの穴「NemesIIS」",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/na530e580272d",
+      "published_at": "2026-12-19T08:25:35+09:00",
+      "image": "media/BK-900010788668518590804208411857459-c546cd9d0c6b5bfc.jpg",
+      "image_sha256": "c546cd9d0c6b5bfcf28d7957b77ad9fdce342bedcf3fc85e09298924f24f3084"
+    },
+    {
+      "bk_id": "BK-90008648242295539704804169257488",
+      "title": "ChatGPTがカメラと画面を見ながら話せるように — GPT-Live-1.2はPlus以上、無料版は音声のみのQuip",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ne2359e263b72",
+      "published_at": "2026-12-19T08:24:41+09:00",
+      "image": "media/BK-90008648242295539704804169257488-416364246768324e.jpg",
+      "image_sha256": "416364246768324e99e6e84ae9b1d51aefa1e41b217a9225c976ecccc030673e"
+    },
+    {
+      "bk_id": "BK-900031524609118564398506753002192",
+      "title": "AIが転記した金額、承認する人はどこを見る？ 見積書の小計と合計で考える",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/na9c91971347c",
+      "published_at": "2026-12-19T08:23:56+09:00",
+      "image": "media/BK-900031524609118564398506753002192-bce476f5680ac8bf.jpg",
+      "image_sha256": "bce476f5680ac8bf1df68171ca70d1db79760c90225569fad84f66a48ecd185a"
+    },
+    {
+      "bk_id": "BK-900024640754283766320872886160603",
+      "title": "Excelの数字、誰が変えた？ 人とCopilotの編集を分けて確認する",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc875ec5a5a1d",
+      "published_at": "2026-12-19T08:23:50+09:00",
+      "image": "media/BK-900024640754283766320872886160603-1d4698ad3a6ec9b1.jpg",
+      "image_sha256": "1d4698ad3a6ec9b1ceeafb384ec887a3b121a8a2c3f9cd1734c5ec4d729e597d"
+    },
+    {
+      "bk_id": "BK-900030477047907073063766938600031",
+      "title": "Claudeの「quick write」はメールやチャットにそのまま声で書ける — 無料でも試せるが、音声は残らなくても文字は残る",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0995a44ddd02",
+      "published_at": "2026-12-19T08:23:39+09:00",
+      "image": "media/BK-900030477047907073063766938600031-a9418bd12c133c1f.jpg",
+      "image_sha256": "a9418bd12c133c1fa706ad0ebf31967211ec5274bc4e4c6db581284eeea5e7bc"
+    },
+    {
+      "bk_id": "BK-900036169295171436061511129695349",
+      "title": "1Passwordを使っている人は設定を確認してください — 自動入力からメールアドレスが推測されるおそれ",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n40f25d247d13",
+      "published_at": "2026-12-19T08:06:34+09:00",
+      "image": "media/BK-900036169295171436061511129695349-f24bb7b25443c083.jpg",
+      "image_sha256": "f24bb7b25443c0835fd90e72cbd6db294b844c6c79ccc2471fea5f742a90f02f"
+    },
+    {
+      "bk_id": "BK-900033245426215482770042400480054",
+      "title": "ClaudeがPowerPointを複数枚同時に作る — Wordの修正一覧とあわせて、Office内AIの「確認のしやすさ」が変わった",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nfd142640716a",
+      "published_at": "2026-12-18T07:58:55+09:00",
+      "image": "media/BK-900033245426215482770042400480054-795762c1a926bf98.jpg",
+      "image_sha256": "795762c1a926bf9885b91fad9dffb04fb5ed69c367f46d5ce351cb425190b5a4"
+    },
+    {
+      "bk_id": "BK-900025304424664417790281528348873",
+      "title": "LINEのAIが月480円で3倍に — 「Agent i+」は単独加入できるが、対象外のアプリがある",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc3bd8d328e49",
+      "published_at": "2026-12-18T07:57:59+09:00",
+      "image": "media/BK-900025304424664417790281528348873-37623f2e9c4c8247.jpg",
+      "image_sha256": "37623f2e9c4c824716c749594c7a2be417b16915440fe936ee3958118f5a883e"
+    },
+    {
+      "bk_id": "BK-900027084437710364282099099665121",
+      "title": "自分が急に入院したら。家族に渡すのは暗証番号ではなく、連絡先の地図",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb7d5c0b3b80f",
+      "published_at": "2026-12-18T07:53:43+09:00",
+      "image": "media/BK-900027084437710364282099099665121-f135a06df42a2a8a.jpg",
+      "image_sha256": "f135a06df42a2a8a6e7ad427ae15044a0af2b8157e24b18d81200dcbe3114978"
+    },
+    {
+      "bk_id": "BK-900057020780527289631724773152447",
+      "title": "家族の声で「今すぐ振り込んで」。声で決めず、いつもの番号にかけ直す",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ne2e0a01e59fd",
+      "published_at": "2026-12-18T07:53:22+09:00",
+      "image": "media/BK-900057020780527289631724773152447-b5b64d817fa54c33.jpg",
+      "image_sha256": "b5b64d817fa54c33bcf72e2769d773bf24bd1e7f7fda0cf5678a9e41ca524b11"
+    },
+    {
+      "bk_id": "BK-900059410153858940024249001220171",
+      "title": "PowerPointを社外に渡す前に。ノートとコメントは「配布用コピー」で確かめる",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ncdd371a7a8b4",
+      "published_at": "2026-12-18T07:52:57+09:00",
+      "image": "media/BK-900059410153858940024249001220171-c9f43013cfbe36b2.jpg",
+      "image_sha256": "c9f43013cfbe36b2fa50deae63fa607c9bf8c330d12b15bb9cf7b5f33f52fc23"
+    },
+    {
+      "bk_id": "BK-900039300845618633922863579906880",
+      "title": "一度出金できても、次の振込は止めて確認。著名人をかたる投資勧誘",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n2c36b878ec83",
+      "published_at": "2026-12-18T07:52:06+09:00",
+      "image": "media/BK-900039300845618633922863579906880-6b3f82486dc2b83e.jpg",
+      "image_sha256": "6b3f82486dc2b83e4692920cf2e8b6cb219311ef2a785f072732f2c257a45f4d"
+    },
+    {
+      "bk_id": "BK-900060869502527762054234260088975",
+      "title": "共有のGoogle Sheets、自分だけ絞り込むには？「Only」を押す前に見るところ",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n31ee0b4a9e4b",
+      "published_at": "2026-12-18T07:51:06+09:00",
+      "image": "media/BK-900060869502527762054234260088975-01e64eacdb197868.jpg",
+      "image_sha256": "01e64eacdb197868bf05ecbc74e360689d977fdfacc26f346489886831a03237"
+    },
+    {
+      "bk_id": "BK-900016341612147610537710138827225",
+      "title": "説明が予定より長いときに｜PowerPointでスライド別の時間を確認し、配分を見直す方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n13e907812458",
+      "published_at": "2026-12-18T07:49:03+09:00",
+      "image": "media/BK-900016341612147610537710138827225-1380b174453607e3.jpg",
+      "image_sha256": "1380b174453607e3a52500371679f472b029e8c95c08004fb672986b9b728d68"
+    },
+    {
+      "bk_id": "BK-90002129701472568612666655224731",
+      "title": "LINE乗っ取りに備える5つの確認項目｜パスワード・ログイン許可・端末・Web認証・パスキー",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ne16e023205c9",
+      "published_at": "2026-12-18T07:48:59+09:00",
+      "image": "media/BK-90002129701472568612666655224731-55202d8294d55b19.jpg",
+      "image_sha256": "55202d8294d55b1910de90a7fefe3019b860858c4476d9c8b2bd3d3cacb431f9"
+    },
+    {
+      "bk_id": "BK-900030024109789487256903261821563",
+      "title": "職場の「嫌な人」に時間を使いすぎていませんか — 受け流し方と、力の使い先の決め方",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n84bc732966a1",
+      "published_at": "2026-12-18T01:34:44+09:00",
+      "image": "media/BK-900030024109789487256903261821563-c1f123835672f711.jpg",
+      "image_sha256": "c1f123835672f7118dbe1f02babeaf1c73104abbf306b586b5cb2fd4133fbc02"
+    },
+    {
       "bk_id": "BK-900048537179626339346186735603596",
       "title": "Google AI Studioで無料公開できるアプリが2個から10個に — データ確認とアクセス解析も同じ画面で",
       "category": "",
