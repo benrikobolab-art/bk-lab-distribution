@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900028056419860299453572053201285",
+      "title": "AIエージェントの評価を始める｜最初のテストケースで入力と合格条件を書く方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n7e6413b54e59",
+      "published_at": "2026-12-21T08:05:59+09:00",
+      "image": "media/BK-900028056419860299453572053201285-e88d5f604ca4a126.jpg",
+      "image_sha256": "e88d5f604ca4a12605c0a6e9da49d8337e1d1eb194bffbdf2732a51c051d01a2"
+    },
+    {
       "bk_id": "BK-900051360933540294632916307179811",
       "title": "ベテランの頭の中を、AIで引き継ぎマニュアルに — 事務・総務のための作り方とテンプレート項目",
       "category": "",
