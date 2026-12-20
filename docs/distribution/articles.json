@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900058017437699425651220067646197",
+      "title": "フリーWi-Fiを使う前に｜接続先とファイル共有、利用中の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nd7e3f026f0e9",
+      "published_at": "2026-12-21T07:14:07+09:00",
+      "image": "media/BK-900058017437699425651220067646197-93e95a25a1f42170.jpg",
+      "image_sha256": "93e95a25a1f421702e3867c6a8571304a2558ef4e0449796e37434c0cc62f6ee"
+    },
+    {
+      "bk_id": "BK-900070620260922975977705530117080",
+      "title": "ChatGPTでfreee、確定申告のどこまでできる？ レシート1枚で確認する",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n5c486d1d7381",
+      "published_at": "2026-12-21T07:12:42+09:00",
+      "image": "media/BK-900070620260922975977705530117080-66f430f9e03ef618.jpg",
+      "image_sha256": "66f430f9e03ef6183559f1121437326f081a89550aaef3b8dfba693e5a283b0b"
+    },
+    {
       "bk_id": "BK-900023580721762672117169617942475",
       "title": "置き配は勝手に標準になる？ 注文の前後で見る3つの場所",
       "category": "",
