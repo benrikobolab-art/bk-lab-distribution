@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900034868400419623693062996721857",
+      "title": "国産LLM「Noetra」2種は無償提供 — ただし対象は国内の法人・団体、非商用・審査あり",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n794e095b9fdc",
+      "published_at": "2026-12-21T07:16:15+09:00",
+      "image": "media/BK-900034868400419623693062996721857-dacfd2208d252ede.jpg",
+      "image_sha256": "dacfd2208d252ede39198653fde682d18bba89ddbf6cade6f36a2c441f62e562"
+    },
+    {
+      "bk_id": "BK-900054513165894421073947363470260",
+      "title": "スマホがない！ 探す・ロック・回線停止をどう切り分ける？｜回線の例はau",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n392c823b2197",
+      "published_at": "2026-12-21T07:15:19+09:00",
+      "image": "media/BK-900054513165894421073947363470260-6633b7609b26ec61.jpg",
+      "image_sha256": "6633b7609b26ec61bb0061c5b2ba9622c2a53fbbcaadbf151593512e479d7645"
+    },
+    {
+      "bk_id": "BK-900053894832908517196609708123042",
+      "title": "GitHubの「直りました」に貼るな — Codex・Claude Codeの不具合報告に、個別仕様の偽修正が50件",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n06991374edcd",
+      "published_at": "2026-12-21T07:14:53+09:00",
+      "image": "media/BK-900053894832908517196609708123042-ade7848e5afd6289.jpg",
+      "image_sha256": "ade7848e5afd6289c1ed1b01ed9e07c1bdddc80e4723a9d2ab37e6d32d652c8b"
+    },
+    {
       "bk_id": "BK-900058017437699425651220067646197",
       "title": "フリーWi-Fiを使う前に｜接続先とファイル共有、利用中の確認点",
       "category": "",
