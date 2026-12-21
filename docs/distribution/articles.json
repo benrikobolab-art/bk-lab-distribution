@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900070393514754031647147082287272",
+      "title": "AIが見つけた前例は、今回の承認じゃない。月次報告の2ファイルで考える",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/naebf400482dc",
+      "published_at": "2026-12-22T07:34:08+09:00",
+      "image": "media/BK-900070393514754031647147082287272-f0936c2fba05ff44.jpg",
+      "image_sha256": "f0936c2fba05ff4471d38f14a6195b06976716a2de78d9a676cd03941ee0ac6a"
+    },
+    {
+      "bk_id": "BK-900067500813209360011540647367958",
+      "title": "3人で約2.8か月、国産モデル「edama-petit-0.1」は商用可で公開 — Noetraとは正反対の配り方",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n8abb7bb24255",
+      "published_at": "2026-12-22T07:23:36+09:00",
+      "image": "media/BK-900067500813209360011540647367958-d293e2a55c561269.jpg",
+      "image_sha256": "d293e2a55c56126992c6ebd06d3b6e8807666f237a61fb936bb66b8196333ec0"
+    },
+    {
       "bk_id": "BK-900049184812250903472625609990017",
       "title": "Google Antigravityがスマホに — PCを閉じてもクラウドで進み、通知は「止まった時」と「終わった時」だけ",
       "category": "",
