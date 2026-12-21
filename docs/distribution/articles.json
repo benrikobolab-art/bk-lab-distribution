@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900019887772370888617118536746163",
+      "title": "親のスマホで確認したい防犯設定｜画面ロック・更新・電話・メッセージ",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0b189e4e7b26",
+      "published_at": "2026-12-22T07:16:51+09:00",
+      "image": "media/BK-900019887772370888617118536746163-8e97ec4c00bfb3a8.jpg",
+      "image_sha256": "8e97ec4c00bfb3a8ac6f11fbe15a7c0c242bcb9b77b071649dd4c035cc152292"
+    },
+    {
+      "bk_id": "BK-900029319030725929608091903209071",
+      "title": "Claude Sonnet 5.6は無料プランの既定に — Opus 5.6と価格据え置き、ただし止まる依頼も増えた",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n3ae82a3ee401",
+      "published_at": "2026-12-22T07:12:39+09:00",
+      "image": "media/BK-900029319030725929608091903209071-a586690ee8da6e1f.jpg",
+      "image_sha256": "a586690ee8da6e1ffaf256029d80f17d4c98538e12f1a9e1f142d2c62645879e"
+    },
+    {
       "bk_id": "BK-90002276053898746641826152006588",
       "title": "RTX 3080 TiでMuse Glimmer 1.5を試した。「東京」の2文字に61秒",
       "category": "",
