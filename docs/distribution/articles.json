@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90002276053898746641826152006588",
+      "title": "RTX 3080 TiでMuse Glimmer 1.5を試した。「東京」の2文字に61秒",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n992289d46aee",
+      "published_at": "2026-12-21T17:24:31+09:00",
+      "image": "media/BK-90002276053898746641826152006588-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
       "bk_id": "BK-900055216606285283038830736948556",
       "title": "「部下が育たない」前に答える質問 — 3か月後、何を一人で任せられるようにしたいか",
       "category": "",
