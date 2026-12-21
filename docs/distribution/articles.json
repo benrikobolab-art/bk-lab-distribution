@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900049184812250903472625609990017",
+      "title": "Google Antigravityがスマホに — PCを閉じてもクラウドで進み、通知は「止まった時」と「終わった時」だけ",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n322b9ab9e244",
+      "published_at": "2026-12-22T07:21:18+09:00",
+      "image": "media/BK-900049184812250903472625609990017-d5ba9c11168b1bcc.jpg",
+      "image_sha256": "d5ba9c11168b1bcc34600c6dd976196b6089c92703d609ddc6f1b6b7185be098"
+    },
+    {
+      "bk_id": "BK-900023943750154320741472621306219",
+      "title": "Excelのプルダウンに選択肢を追加する前に｜入力規則の元を見分ける手順",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n5dfcbb330c03",
+      "published_at": "2026-12-22T07:19:26+09:00",
+      "image": "media/BK-900023943750154320741472621306219-47fb0f367b778ecd.jpg",
+      "image_sha256": "47fb0f367b778ecda78030d8f59cdf5d62d15775f58d1cb7595b1964d4bf5454"
+    },
+    {
+      "bk_id": "BK-900060319175965356279809462476111",
+      "title": "食品の色が変わったら？ りんご・じゃがいもの変色と、カビや異臭の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n1a9ee47ce8f0",
+      "published_at": "2026-12-22T07:17:56+09:00",
+      "image": "media/BK-900060319175965356279809462476111-e63b9bb387c98ae1.jpg",
+      "image_sha256": "e63b9bb387c98ae1ef0b55d71fc0af2e6e155338af8b434cc83ffead96a005ce"
+    },
+    {
       "bk_id": "BK-900019887772370888617118536746163",
       "title": "親のスマホで確認したい防犯設定｜画面ロック・更新・電話・メッセージ",
       "category": "",
