@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900055216606285283038830736948556",
+      "title": "「部下が育たない」前に答える質問 — 3か月後、何を一人で任せられるようにしたいか",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ne7d3733fcb07",
+      "published_at": "2026-12-21T12:07:08+09:00",
+      "image": "media/BK-900055216606285283038830736948556-c67cd06a7a284f57.jpg",
+      "image_sha256": "c67cd06a7a284f57c2c6cb1799df9857e037ca10810d4653a46f07d3c455de0b"
+    },
+    {
       "bk_id": "BK-900028056419860299453572053201285",
       "title": "AIエージェントの評価を始める｜最初のテストケースで入力と合格条件を書く方法",
       "category": "",
