@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900025162684104256045047183191126",
+      "title": "副業の領収書保存は「収入20万円超」へ — 2028年分の判定は、今年2026年の収入で決まる",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ncbd0c3641ed8",
+      "published_at": "2026-12-23T07:17:42+09:00",
+      "image": "media/BK-900025162684104256045047183191126-a3794493d8d04378.jpg",
+      "image_sha256": "a3794493d8d043786caffc1bab53a50437c33244eb10335b19bedd5578990b32"
+    },
+    {
+      "bk_id": "BK-900071169871470713172784034692370",
+      "title": "GitHub CopilotアプリでExcelブックの編集を頼む前に｜Microsoft 365へ渡る会話と確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6ecd06959951",
+      "published_at": "2026-12-23T07:17:29+09:00",
+      "image": "media/BK-900071169871470713172784034692370-b1e2619131496b2c.jpg",
+      "image_sha256": "b1e2619131496b2c4a7732e188c81cb03809150987ec9acc3978cd58f6ef67ca"
+    },
+    {
       "bk_id": "BK-900039738148092236219961353943182",
       "title": "「Excel方眼紙」をAIに読ませるスキルが無償公開 — 罫線とセル結合を手がかりに、2027年6月30日まで",
       "category": "",
