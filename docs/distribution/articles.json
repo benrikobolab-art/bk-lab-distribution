@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900031726898039596549038132635287",
+      "title": "ChatGPTやClaudeの記憶と会話をGeminiへ — ZIPは5GBまで、移る範囲の確認が必要",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nba09ccb011fa",
+      "published_at": "2026-12-23T07:13:19+09:00",
+      "image": "media/BK-900031726898039596549038132635287-a87cf2d0a3543e71.jpg",
+      "image_sha256": "a87cf2d0a3543e716e07d9f14d461284ad7c91f52c1c7df9dc40a868aa28df72"
+    },
+    {
+      "bk_id": "BK-900035036584392132269129261571288",
+      "title": "SBIネオバンキング提供の銀行アプリに不正アクセス｜公表された情報と利用銀行の確認先",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc3fc106c8a48",
+      "published_at": "2026-12-23T07:12:57+09:00",
+      "image": "media/BK-900035036584392132269129261571288-d82f7ccb4a6cc3cf.jpg",
+      "image_sha256": "d82f7ccb4a6cc3cff62d4c0abedccf09d21c6ef0875f0dc9a621fa9a57fe74cf"
+    },
+    {
       "bk_id": "BK-900070393514754031647147082287272",
       "title": "AIが見つけた前例は、今回の承認じゃない。月次報告の2ファイルで考える",
       "category": "",
