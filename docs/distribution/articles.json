@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900039738148092236219961353943182",
+      "title": "「Excel方眼紙」をAIに読ませるスキルが無償公開 — 罫線とセル結合を手がかりに、2027年6月30日まで",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n209c81ac8652",
+      "published_at": "2026-12-23T07:15:43+09:00",
+      "image": "media/BK-900039738148092236219961353943182-b9839836c6c21e60.jpg",
+      "image_sha256": "b9839836c6c21e60be522ba8f667f2ca83af775eac76e98aae19a7bffe27678f"
+    },
+    {
+      "bk_id": "BK-90001104169608700658605072154344",
+      "title": "JAL、2027年1月1日搭乗分からモバイルバッテリーの機内持ち込み上限を100Wh以下に｜出発前の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nd9b832e8679d",
+      "published_at": "2026-12-23T07:15:20+09:00",
+      "image": "media/BK-90001104169608700658605072154344-10f3b04e2720a60e.jpg",
+      "image_sha256": "10f3b04e2720a60ec38e25b838aafe1abf64b48a64f94c4f119105db63242434"
+    },
+    {
       "bk_id": "BK-900031726898039596549038132635287",
       "title": "ChatGPTやClaudeの記憶と会話をGeminiへ — ZIPは5GBまで、移る範囲の確認が必要",
       "category": "",
