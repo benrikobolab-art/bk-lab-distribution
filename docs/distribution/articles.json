@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900016530993033620583264945246730",
+      "title": "楽天ペイの「楽天カードタッチ決済」は2027年2月15日13時で終了 — AndroidはGoogle Payへ移行を",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n75e3acc362ca",
+      "published_at": "2026-12-23T12:46:54+09:00",
+      "image": "media/BK-900016530993033620583264945246730-3451fac3cbfa79b1.jpg",
+      "image_sha256": "3451fac3cbfa79b1f772f0c73893e547edfb1f0ef9ee444a0a2aec52a56d5209"
+    },
+    {
       "bk_id": "BK-900052968783152628670637984598775",
       "title": "ケーブル2本を巻き取って、駐車位置まで探せる — CIO車載充電器を仕様から見る確認点",
       "category": "",
