@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900020371874724132992000293150508",
+      "title": "Iris-360で工場を360度再現できる？ Google ColabのGPUを実測して、公式デモで試してみた",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nbaf8bc942e32",
+      "published_at": "2026-12-23T12:40:43+09:00",
+      "image": "media/BK-900020371874724132992000293150508-bc1b182b2f8923a8.jpg",
+      "image_sha256": "bc1b182b2f8923a84e26dd116facdec43e15957cb6b82b3ccc2a59f180d0c2d3"
+    },
+    {
       "bk_id": "BK-90008541645428432152860068024283",
       "title": "昇格論文の「部下を育成します」が抽象論になる理由 — 誰が・何を・いつまでに一人でできるかまで書く",
       "category": "",
