@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900052968783152628670637984598775",
+      "title": "ケーブル2本を巻き取って、駐車位置まで探せる — CIO車載充電器を仕様から見る確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n65918c2c8aba",
+      "published_at": "2026-12-23T12:43:06+09:00",
+      "image": "media/BK-900052968783152628670637984598775-1ef352c5254e92c7.jpg",
+      "image_sha256": "1ef352c5254e92c73db90e1f589796ccde4df7b7d28560d42620828ba0727c34"
+    },
+    {
       "bk_id": "BK-900020371874724132992000293150508",
       "title": "Iris-360で工場を360度再現できる？ Google ColabのGPUを実測して、公式デモで試してみた",
       "category": "",
