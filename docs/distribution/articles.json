@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900057459489113494151883820185030",
+      "title": "IIJ「ここのーと」の災害時安否報告機能｜登録済み家族が送れる情報と利用の前提",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/na19f07d043de",
+      "published_at": "2026-12-24T07:09:55+09:00",
+      "image": "media/BK-900057459489113494151883820185030-c0670c6a9a058112.jpg",
+      "image_sha256": "c0670c6a9a05811260858fba44e247bf4d7495f9f979bb73fa4ffe072ef81146"
+    },
+    {
+      "bk_id": "BK-90006829686305221107062031944843",
+      "title": "KDDI災害用伝言板の通知メール、2026年12月22日から共通アドレスに｜家族に伝えたい受信設定の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nba0712de11dc",
+      "published_at": "2026-12-24T07:09:09+09:00",
+      "image": "media/BK-90006829686305221107062031944843-608aaa77f1d68e53.jpg",
+      "image_sha256": "608aaa77f1d68e53c6eddb05ab9e1c637e2a184bc6e6c5c1ec4ce43cbcf1912b"
+    },
+    {
       "bk_id": "BK-900038654915627200433195993062362",
       "title": "ETC旧規格は2027年4月からすぐ使えなくなる？ 2031年度末の買い替えまでに確認すること",
       "category": "",
