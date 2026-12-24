@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900018920219771190814408242168995",
+      "title": "年末の大雪予報。高速道路に乗る前に確認したい3つの情報",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n9a0cce8fb0d2",
+      "published_at": "2026-12-24T09:25:10+09:00",
+      "image": "media/BK-900018920219771190814408242168995-03d566c46b5a8301.jpg",
+      "image_sha256": "03d566c46b5a830185fa1d14e1d58ac48bbbcf3587d9671e43f02e34ff0871aa"
+    },
+    {
       "bk_id": "BK-900037959811934662575861446402244",
       "title": "AIは全要件の約半数しか判定しなかった。それでも約60％の工数削減が見込めた理由",
       "category": "",
