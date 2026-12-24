@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900037959811934662575861446402244",
+      "title": "AIは全要件の約半数しか判定しなかった。それでも約60％の工数削減が見込めた理由",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc08eb5b8bc78",
+      "published_at": "2026-12-24T09:18:51+09:00",
+      "image": "media/BK-900037959811934662575861446402244-855274193b45e679.jpg",
+      "image_sha256": "855274193b45e6796dbf94e10c3e2cd7c5e27c1bafe5aaa38f337740b575bb00"
+    },
+    {
+      "bk_id": "BK-900073332882084405941385004256301",
+      "title": "AIが品質日報から改善点を見つける。でも、記録していない数字は分析できない",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n477b08fd14b5",
+      "published_at": "2026-12-24T09:17:17+09:00",
+      "image": "media/BK-900073332882084405941385004256301-4fa1246c0ebdad51.jpg",
+      "image_sha256": "4fa1246c0ebdad51f4143ec0ded5ba41ca5805cdabc152f0ce36b0dbb7a44a5f"
+    },
+    {
+      "bk_id": "BK-90006008601861330699369550741214",
+      "title": "AIエージェント用スキル約1万件に悪意あるもの — 人気順位と「Safe」表示だけでは守れない",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n145402067a5c",
+      "published_at": "2026-12-24T07:14:35+09:00",
+      "image": "media/BK-90006008601861330699369550741214-b33767aaaeaec7a6.jpg",
+      "image_sha256": "b33767aaaeaec7a60e261db409e540a5717797fd5493e53fc7efa0926f7aaeb4"
+    },
+    {
       "bk_id": "BK-900044339512785864186260201296980",
       "title": "介護の自己負担「2割」は2027年8月から単身240万円以上へ — 新たに約26万人、当面は月7,000円増まで",
       "category": "",
