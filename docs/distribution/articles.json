@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900044339512785864186260201296980",
+      "title": "介護の自己負担「2割」は2027年8月から単身240万円以上へ — 新たに約26万人、当面は月7,000円増まで",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n8e858c172c65",
+      "published_at": "2026-12-24T07:13:16+09:00",
+      "image": "media/BK-900044339512785864186260201296980-1104249c0559d4ef.jpg",
+      "image_sha256": "1104249c0559d4ef58c5a5f1b14e01320887a19110c6a95a8599bce8cd8a45cd"
+    },
+    {
+      "bk_id": "BK-90007643506822229687668698894251",
+      "title": "ChatGPTの会話がExcel・Word・PowerPointへつながる — 無料プランも対象、ただしExcelのメモリとGoogle Sheetsは別",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n2e445ee95087",
+      "published_at": "2026-12-24T07:11:46+09:00",
+      "image": "media/BK-90007643506822229687668698894251-9066560460a5cf7c.jpg",
+      "image_sha256": "9066560460a5cf7c93fcf5ee303c55d6f4fa3a2beecaf6f01044b48648f4db78"
+    },
+    {
+      "bk_id": "BK-900022537497778430534801288057124",
+      "title": "Apple公表のiOS・iPadOS 27.3.1のセキュリティ修正と端末での更新確認方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n1c68b6b87666",
+      "published_at": "2026-12-24T07:11:01+09:00",
+      "image": "media/BK-900022537497778430534801288057124-eb40460f700145d7.jpg",
+      "image_sha256": "eb40460f700145d7d27d0c3cfcd6c0b270f5d6872015710a6d1022880a45feb4"
+    },
+    {
       "bk_id": "BK-900057459489113494151883820185030",
       "title": "IIJ「ここのーと」の災害時安否報告機能｜登録済み家族が送れる情報と利用の前提",
       "category": "",
