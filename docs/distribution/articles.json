@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90005748566050356213327120872865",
+      "title": "ChatGPTとCodexで効果音・環境音・器楽曲を重ねて作れる — ただし歌・声のクローン・既存音声の編集は不可",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n37e5713eb81f",
+      "published_at": "2026-12-25T07:21:32+09:00",
+      "image": "media/BK-90005748566050356213327120872865-ea93e88c1568f591.jpg",
+      "image_sha256": "ea93e88c1568f59106c40ef01baedb365de10b8c1c0043a56d9f2e1d96a91f5b"
+    },
+    {
+      "bk_id": "BK-900046556319349659964888916479605",
+      "title": "e-Taxは明日12月26日0時から10時間停止、年末年始は6日間休止 — 年内の手続きは28日までに",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n474c73167b75",
+      "published_at": "2026-12-25T07:20:22+09:00",
+      "image": "media/BK-900046556319349659964888916479605-ad3cd33881f2cbf5.jpg",
+      "image_sha256": "ad3cd33881f2cbf513d0bbfc9aa4a22d40cec87b841b3e82116252b35273176c"
+    },
+    {
       "bk_id": "BK-900044562800794149001187266431450",
       "title": "ChatGPTの「dots」に専用メールアドレスを設定する方法｜変更できない部分と転送前の確認点",
       "category": "",
