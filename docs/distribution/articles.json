@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900064160187751398677548506482689",
+      "title": "ChatGPTでPayPayクーポンを探す・獲得する際の確認点｜連携と適用条件",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf72deb9e9dde",
+      "published_at": "2026-12-25T07:25:59+09:00",
+      "image": "media/BK-900064160187751398677548506482689-b731fdb41b12cf6c.jpg",
+      "image_sha256": "b731fdb41b12cf6c296a49b6985140ef15c1598ed2618b3ebb9638f3f3c4f3e7"
+    },
+    {
+      "bk_id": "BK-900067802495658784886828772808157",
+      "title": "PayPay銀行の普通預金、2027年2月に金利引き上げへ｜ポイント受取と対象外の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf8b4b380bf8a",
+      "published_at": "2026-12-25T07:25:16+09:00",
+      "image": "media/BK-900067802495658784886828772808157-554831337bb8d759.jpg",
+      "image_sha256": "554831337bb8d759e52b036d1af6c32e00d36e803c7a6494b8785f550a835ebc"
+    },
+    {
       "bk_id": "BK-90005748566050356213327120872865",
       "title": "ChatGPTとCodexで効果音・環境音・器楽曲を重ねて作れる — ただし歌・声のクローン・既存音声の編集は不可",
       "category": "",
