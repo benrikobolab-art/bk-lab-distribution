@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900041208186566642528270537407088",
+      "title": "SNSの副業勧誘で月額費だけ支払う相談も｜契約前に確かめたい作業と収入の仕組み",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6f5e4e574e3b",
+      "published_at": "2026-12-25T08:32:50+09:00",
+      "image": "media/BK-900041208186566642528270537407088-fc1e462f6d36eb33.jpg",
+      "image_sha256": "fc1e462f6d36eb33d0d307ce6f37ccd2cb76610bb4287ae8f7c42fcd0e40adf3"
+    },
+    {
+      "bk_id": "BK-900058594757458405705855844007874",
+      "title": "記事を動画にする「Utsushiyo」｜対話でできることと公開前の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n03cfde18ca3d",
+      "published_at": "2026-12-25T08:32:23+09:00",
+      "image": "media/BK-900058594757458405705855844007874-0c07d9578ce8a290.jpg",
+      "image_sha256": "0c07d9578ce8a2904fad0e899d9e96155ea039de394a7e6e87205fcece77ced9"
+    },
+    {
       "bk_id": "BK-900064160187751398677548506482689",
       "title": "ChatGPTでPayPayクーポンを探す・獲得する際の確認点｜連携と適用条件",
       "category": "",
