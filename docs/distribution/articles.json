@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900074224896150172929791084437566",
+      "title": "スマホで始めたChatGPTの相談をExcel・Word・PowerPointで続きから — 無料プランも対象、ただし順次提供でExcelのメモリは要確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n943f8b6068f4",
+      "published_at": "2026-12-26T08:47:22+09:00",
+      "image": "media/BK-900074224896150172929791084437566-e09e9229a2d4f86c.jpg",
+      "image_sha256": "e09e9229a2d4f86cd8877e52e60b5b8651c135a627884f38ed1c3704fce339ad"
+    },
+    {
       "bk_id": "BK-900042873023489671398963144281076",
       "title": "Qwen画像AIはWindowsで約20秒、Mac M4で約250秒｜実測比較と導入を見送った理由",
       "category": "",
