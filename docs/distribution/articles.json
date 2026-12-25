@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900042873023489671398963144281076",
+      "title": "Qwen画像AIはWindowsで約20秒、Mac M4で約250秒｜実測比較と導入を見送った理由",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nd75f67d2b10b",
+      "published_at": "2026-12-26T03:26:57+09:00",
+      "image": "media/BK-900042873023489671398963144281076-88220fe8fd4f783c.jpg",
+      "image_sha256": "88220fe8fd4f783cc8503e02b7a792a187984772b0163b8acd84fe56107e1b81"
+    },
+    {
       "bk_id": "BK-900023382202558819512733266657544",
       "title": "年末年始、飲む前に帰り方を決めよう｜各地の交通安全運動と飲酒運転を防ぐ確認点",
       "category": "",
