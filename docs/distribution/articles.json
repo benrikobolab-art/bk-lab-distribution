@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900069521958114263938224129942665",
+      "title": "AIが出した答えを仕事で説明するには｜根拠の照合と判断者の確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb0d4cdecc5d5",
+      "published_at": "2026-12-26T08:50:00+09:00",
+      "image": "media/BK-900069521958114263938224129942665-07630d615f636c5b.jpg",
+      "image_sha256": "07630d615f636c5b75a1b98d03906e0f4342b94771a7a649467ceb487188eb60"
+    },
+    {
+      "bk_id": "BK-900056290288941115093645422686676",
+      "title": "2027年度予算案は151.6兆円で過去最大 — 税収99.7兆円でも国債39.5兆円、閣議決定は成立ではない",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ndd48ecca6519",
+      "published_at": "2026-12-26T08:49:57+09:00",
+      "image": "media/BK-900056290288941115093645422686676-9393da2efa119257.jpg",
+      "image_sha256": "9393da2efa119257b1c343424b8721c7467ae32009f1996b084051ab04a425f5"
+    },
+    {
+      "bk_id": "BK-900022743090982105138348714124485",
+      "title": "親に「通帳を見せて」と言う前に｜介護に必要な手助けと費用・相談先の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6bad82d6a6ba",
+      "published_at": "2026-12-26T08:49:25+09:00",
+      "image": "media/BK-900022743090982105138348714124485-d63c3944020ae42f.jpg",
+      "image_sha256": "d63c3944020ae42f3570d949d645e99802436fe3fd1d0c81e892e4edba40b61b"
+    },
+    {
       "bk_id": "BK-900074224896150172929791084437566",
       "title": "スマホで始めたChatGPTの相談をExcel・Word・PowerPointで続きから — 無料プランも対象、ただし順次提供でExcelのメモリは要確認",
       "category": "",
