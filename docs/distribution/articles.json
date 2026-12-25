@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900045861376578670347283526523633",
+      "title": "日本版DBSは12月25日に施行 — でも確認システムは2028年4月目標、当面は紙と「働き始めてから6か月以内」",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/na9a1f5a36950",
+      "published_at": "2026-12-26T08:52:24+09:00",
+      "image": "media/BK-900045861376578670347283526523633-9df2d0c605a0ffd6.jpg",
+      "image_sha256": "9df2d0c605a0ffd618a64016c41ae1c73825feb423e93797028282f0b85bd7a3"
+    },
+    {
+      "bk_id": "BK-900012248743719510330633101100336",
+      "title": "ヨーグルトをスーパーで選ぶときに｜食べ方・栄養表示・1食単価の確認法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nbe9f5320662f",
+      "published_at": "2026-12-26T08:50:33+09:00",
+      "image": "media/BK-900012248743719510330633101100336-a7173e6b0d6064bb.jpg",
+      "image_sha256": "a7173e6b0d6064bb4352e5da4bfa5cd9f1e37c3816e45ebd405b8e9449e9b7a9"
+    },
+    {
       "bk_id": "BK-900069521958114263938224129942665",
       "title": "AIが出した答えを仕事で説明するには｜根拠の照合と判断者の確認",
       "category": "",
