@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900048445788853309745077123073254",
+      "title": "AIで作った月次品質報告、前月の数字が残っていない？ Stella Agentで既存ひな形を使う前の3つの照合",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf478a2c78d70",
+      "published_at": "2026-12-26T10:17:18+09:00",
+      "image": "media/BK-900048445788853309745077123073254-c2648def3912b94d.jpg",
+      "image_sha256": "c2648def3912b94d3ea364bfe4a568098d51047a4e917367e8ec800ef57769bc"
+    },
+    {
+      "bk_id": "BK-900032042431004479877772286787340",
+      "title": "紙の日報をAIで読み取っても、不良率2％だけでは安心できない｜Platio導入前の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6b7eee8dc41c",
+      "published_at": "2026-12-26T10:15:43+09:00",
+      "image": "media/BK-900032042431004479877772286787340-8b05d6bf5a7cab59.jpg",
+      "image_sha256": "8b05d6bf5a7cab599f850f75348fc4e4e6f3d83e352988124496a49072c94131"
+    },
+    {
       "bk_id": "BK-900045861376578670347283526523633",
       "title": "日本版DBSは12月25日に施行 — でも確認システムは2028年4月目標、当面は紙と「働き始めてから6か月以内」",
       "category": "",
