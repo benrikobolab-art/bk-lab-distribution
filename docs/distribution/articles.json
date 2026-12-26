@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900023295351869476307043981070152",
+      "title": "長い会話のあと、AIエージェントは前に伝えた安全条件を守れるか｜「GHOST」研究と実行前の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n80a258883165",
+      "published_at": "2026-12-27T07:50:03+09:00",
+      "image": "media/BK-900023295351869476307043981070152-31024145efc865ec.jpg",
+      "image_sha256": "31024145efc865eca5aab45abd5d868565f7e8e2082e278e67a56130542c3afe"
+    },
+    {
       "bk_id": "BK-900045584776012665075113154483588",
       "title": "文章に自信がなかった私が、AIでnoteを始め、アプリまで作れた一年",
       "category": "",
