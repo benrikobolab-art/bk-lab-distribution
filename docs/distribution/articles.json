@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900078341821564287081593372196966",
+      "title": "政府AI「源内」はエージェント実行が対話型チャットを初めて上回った — ただし11月に使った職員は約18万人中3.6万人",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ne90477b0f960",
+      "published_at": "2026-12-27T08:06:40+09:00",
+      "image": "media/BK-900078341821564287081593372196966-e34e4cad52bff967.jpg",
+      "image_sha256": "e34e4cad52bff9671fe8a5ffbfb0a546d7ff5e155a9c6b932abdbb392a7fd28f"
+    },
+    {
       "bk_id": "BK-90002814278168944802812654586599",
       "title": "Qwen画像AIをWindowsとMacで試す前に｜量子化版の利用条件と速度比較の確認点",
       "category": "",
