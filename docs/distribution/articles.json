@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900042646010049932981648003890113",
+      "title": "Claudeの「Auto」は何を選ぶ？利用条件とモデル・回答の確認方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nfba8f84b1d17",
+      "published_at": "2026-12-26T10:19:38+09:00",
+      "image": "media/BK-900042646010049932981648003890113-96aaeedcb149b0b3.jpg",
+      "image_sha256": "96aaeedcb149b0b3ddce65bac704a69696264f12561d87ebf7b219559a55cd80"
+    },
+    {
+      "bk_id": "BK-900017463320769618846504972718513",
+      "title": "冷蔵庫の自動製氷機、うちの型番は対象？ 12月25日第2報で確認したいこと",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n909d7468c743",
+      "published_at": "2026-12-26T10:19:03+09:00",
+      "image": "media/BK-900017463320769618846504972718513-ce5090b75c30b580.jpg",
+      "image_sha256": "ce5090b75c30b580cf4eedc2d7a55a103692d3b03ef6f2dfe38e5a0d6871b8b2"
+    },
+    {
       "bk_id": "BK-900048445788853309745077123073254",
       "title": "AIで作った月次品質報告、前月の数字が残っていない？ Stella Agentで既存ひな形を使う前の3つの照合",
       "category": "",
