@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90002814278168944802812654586599",
+      "title": "Qwen画像AIをWindowsとMacで試す前に｜量子化版の利用条件と速度比較の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n5d5e0792dd7f",
+      "published_at": "2026-12-27T07:52:21+09:00",
+      "image": "media/BK-90002814278168944802812654586599-15410421a4058441.jpg",
+      "image_sha256": "15410421a4058441f939f4a8810087edd83b1e7c78acb453435170eb0874b086"
+    },
+    {
+      "bk_id": "BK-900074765284008595504700893291837",
+      "title": "Googleカレンダーで会議室を選ぶ前に｜定員・設備と予約後の承諾を確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/naf8588538c57",
+      "published_at": "2026-12-27T07:50:57+09:00",
+      "image": "media/BK-900074765284008595504700893291837-fcc2053f81d026f6.jpg",
+      "image_sha256": "fcc2053f81d026f6ce975a699fd456a82ba0a744f22ecafd4f483ea866cc895a"
+    },
+    {
       "bk_id": "BK-900023295351869476307043981070152",
       "title": "長い会話のあと、AIエージェントは前に伝えた安全条件を守れるか｜「GHOST」研究と実行前の確認点",
       "category": "",
