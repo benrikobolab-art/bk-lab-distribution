@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900045584776012665075113154483588",
+      "title": "文章に自信がなかった私が、AIでnoteを始め、アプリまで作れた一年",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nea12d5c63a81",
+      "published_at": "2026-12-26T14:11:04+09:00",
+      "image": "media/BK-900045584776012665075113154483588-f0916b6ea9124337.jpg",
+      "image_sha256": "f0916b6ea91243371fde990a209d59c8b0678ff62c0324abebfcaf8846eb36b0"
+    },
+    {
+      "bk_id": "BK-900016138006961107701502122587952",
+      "title": "自分が知りたいことを記事にできた一年｜2026年の振り返り",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n5b1368e10033",
+      "published_at": "2026-12-26T14:09:47+09:00",
+      "image": "media/BK-900016138006961107701502122587952-743f2ce3da9805af.jpg",
+      "image_sha256": "743f2ce3da9805afb8a477f118b38e2d7e9aba43d100ac243f44fb7236ccce47"
+    },
+    {
       "bk_id": "BK-900046312424691778264952691045135",
       "title": "冷蔵庫の自動製氷機の部品回収｜12月25日第2報と対象製品の確認方法",
       "category": "",
