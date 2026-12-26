@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900077986619463318192967067486967",
+      "title": "食品の消費税1％、店側はなぜ厳しくなる？【店舗編】",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc73a7dd111ab",
+      "published_at": "2026-12-26T11:49:27+09:00",
+      "image": "media/BK-900077986619463318192967067486967-520a1cc04ad0b95b.jpg",
+      "image_sha256": "520a1cc04ad0b95b5ae765498360f18b3124772a3709dab7bbed1b2c511d29d3"
+    },
+    {
+      "bk_id": "BK-900028565044657355928923082691400",
+      "title": "食品の消費税1％、家計はどれだけ助かる？【消費者編】",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n30e221513e99",
+      "published_at": "2026-12-26T11:49:14+09:00",
+      "image": "media/BK-900028565044657355928923082691400-49d79ea169cc5b3e.jpg",
+      "image_sha256": "49d79ea169cc5b3e88bfac0d239dc5cdc95bff42075cf2eaaf777808371650d4"
+    },
+    {
       "bk_id": "BK-900042646010049932981648003890113",
       "title": "Claudeの「Auto」は何を選ぶ？利用条件とモデル・回答の確認方法",
       "category": "",
