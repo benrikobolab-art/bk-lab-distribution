@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900039654393477417552922096731910",
+      "title": "今日17時から申請画面が止まる — デジタル化・AI導入補助金2026、最終締切1月7日17時までの実働日を数える",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n3aedf3fd30de",
+      "published_at": "2026-12-28T07:39:46+09:00",
+      "image": "media/BK-900039654393477417552922096731910-b26b03b1caa4788d.jpg",
+      "image_sha256": "b26b03b1caa4788d63c1d336d67711ae49295f139a669c80ad86567364bf5134"
+    },
+    {
       "bk_id": "BK-90006734054838462286941267598167",
       "title": "GPT-6.3 Astraで作業時間を調べる前に｜20秒の画面録画で開始・終了を照合する方法",
       "category": "",
