@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900015015442365725489918819654986",
+      "title": "ドコモSMTBネット銀行アプリの提供終了告知｜12月24日・28日の対象と、iOSを更新できないときの確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n3a80ff1fa07c",
+      "published_at": "2026-12-28T07:58:11+09:00",
+      "image": "media/BK-900015015442365725489918819654986-c1265b6a333b20de.jpg",
+      "image_sha256": "c1265b6a333b20deeedb8d9144c5074da9b633f7ad4cd6dd9355ec26faf72c46"
+    },
+    {
+      "bk_id": "BK-900022769892766203228483260461417",
+      "title": "JR6社、マルス利用の磁気きっぷを2031年春めどにQR化へ｜近距離券は別日程",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n3584532e3ffc",
+      "published_at": "2026-12-28T07:57:45+09:00",
+      "image": "media/BK-900022769892766203228483260461417-dda97ddede9bb223.jpg",
+      "image_sha256": "dda97ddede9bb223e7806d5d7ed3ee766488d0b58f5e678e81037014578e1118"
+    },
+    {
       "bk_id": "BK-900039654393477417552922096731910",
       "title": "今日17時から申請画面が止まる — デジタル化・AI導入補助金2026、最終締切1月7日17時までの実働日を数える",
       "category": "",
