@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900070128418649469865969469312210",
+      "title": "「今は話したくない」と言われたら｜自殺が心配なとき、本人に直接聞いてもいい？",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n7d700c1b43f9",
+      "published_at": "2026-12-28T08:01:12+09:00",
+      "image": "media/BK-900070128418649469865969469312210-19e490fd48c92ebd.jpg",
+      "image_sha256": "19e490fd48c92ebd03d60b44386d7e733eae4cf4dcee6edd7ead682dfc1ceff3"
+    },
+    {
       "bk_id": "BK-900015015442365725489918819654986",
       "title": "ドコモSMTBネット銀行アプリの提供終了告知｜12月24日・28日の対象と、iOSを更新できないときの確認点",
       "category": "",
