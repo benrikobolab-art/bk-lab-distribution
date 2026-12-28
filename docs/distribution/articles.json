@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900069046453677864816506039721908",
+      "title": "【福袋の選び方】買う前の3つの確認｜中身・使う物の合計・返品と期限",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb4899516be1f",
+      "published_at": "2026-12-28T14:25:36+09:00",
+      "image": "media/BK-900069046453677864816506039721908-c48c8da23df8c1e5.jpg",
+      "image_sha256": "c48c8da23df8c1e5a5ac3f058e33d29fe0e5bae5d2d46a21ad081fc7036e0de1"
+    },
+    {
+      "bk_id": "BK-900016765253662760391301784613122",
+      "title": "【2027年福袋】充電器・イヤホンは本当にお得？ 中身が見える福袋とランダム福袋を比較",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n820ba9c0d4ce",
+      "published_at": "2026-12-28T14:24:56+09:00",
+      "image": "media/BK-900016765253662760391301784613122-9e7eee6f657e6136.jpg",
+      "image_sha256": "9e7eee6f657e6136dca278c3d0838b2483f3e1acbf5a5b0d909f7e75e4b0aee9"
+    },
+    {
+      "bk_id": "BK-900040376997708157589339161167911",
+      "title": "【2027年福袋】UCC・カルディのコーヒー福袋は飲み切れる量？ 完売と初売りを確認",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n2acb894a4d03",
+      "published_at": "2026-12-28T14:24:10+09:00",
+      "image": "media/BK-900040376997708157589339161167911-801707a66f53741e.jpg",
+      "image_sha256": "801707a66f53741e79976df92afbc88d84e57540f27b3b3bdfc065791faad7d9"
+    },
+    {
       "bk_id": "BK-900021394716118685219628626129349",
       "title": "マイナポータルの一部停止｜年末に止まる申請、使える確認機能と問い合わせ先",
       "category": "",
