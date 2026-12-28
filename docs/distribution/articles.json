@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900065026750498062712405593975314",
+      "title": "Google Picsでアイキャッチの背景を編集するとき｜見出しを照合する確認法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb1d0cfc0068e",
+      "published_at": "2026-12-28T09:42:36+09:00",
+      "image": "media/BK-900065026750498062712405593975314-49fe5bbed86862e1.jpg",
+      "image_sha256": "49fe5bbed86862e12f340df3ab3bd00b564e395e7e78eefdf32ec97884eb4bad"
+    },
+    {
       "bk_id": "BK-900035275696312269227405985745615",
       "title": "「電気代が安くなる」と訪問されたら、検針票を見せる前に確認したいこと",
       "category": "",
