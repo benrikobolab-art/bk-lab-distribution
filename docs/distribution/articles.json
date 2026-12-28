@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900021394716118685219628626129349",
+      "title": "マイナポータルの一部停止｜年末に止まる申請、使える確認機能と問い合わせ先",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf368e056fec1",
+      "published_at": "2026-12-28T09:43:44+09:00",
+      "image": "media/BK-900021394716118685219628626129349-c43fc91b106343aa.jpg",
+      "image_sha256": "c43fc91b106343aac2280b3c2e357baf4354547fee64dd9904eea48886f2c3d5"
+    },
+    {
       "bk_id": "BK-900065026750498062712405593975314",
       "title": "Google Picsでアイキャッチの背景を編集するとき｜見出しを照合する確認法",
       "category": "",
