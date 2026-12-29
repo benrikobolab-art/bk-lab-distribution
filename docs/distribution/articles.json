@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900025578727749706080393153658706",
+      "title": "Stella Agentで月次品質報告を作ると想定したら｜既存ひな形と元データの3つの照合点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6c3efe6a2fc0",
+      "published_at": "2026-12-29T09:30:13+09:00",
+      "image": "media/BK-900025578727749706080393153658706-392c14818c9f5e19.jpg",
+      "image_sha256": "392c14818c9f5e19346b20d8993672123c9e3e07c2dadaafec16e8eacd7581c1"
+    },
+    {
       "bk_id": "BK-90001730791213445042883880065057",
       "title": "PowerPointで梱包写真の全景と封かん位置の拡大窓を並べる方法",
       "category": "",
