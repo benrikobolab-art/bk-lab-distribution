@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900034317616183390979188698776118",
+      "title": "紙の日報をPlatioで読み取る前に｜不良率と入力項目の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n6586c4237831",
+      "published_at": "2026-12-29T22:50:11+09:00",
+      "image": "media/BK-900034317616183390979188698776118-916cc600f27efe15.jpg",
+      "image_sha256": "916cc600f27efe15dbf312f15edfe4b796653fbd2e3a60b480724e420adad293"
+    },
+    {
       "bk_id": "BK-900031035021547187291662417164952",
       "title": "毎朝7時にネタを出してくるAIと、記事づくりを分担している話",
       "category": "",
