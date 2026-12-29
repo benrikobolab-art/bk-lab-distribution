@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90001730791213445042883880065057",
+      "title": "PowerPointで梱包写真の全景と封かん位置の拡大窓を並べる方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n66feeb91b9f4",
+      "published_at": "2026-12-29T09:28:15+09:00",
+      "image": "media/BK-90001730791213445042883880065057-5a8220c3ca2010c8.jpg",
+      "image_sha256": "5a8220c3ca2010c8acf915b763d265aeea64db04b0cf03d27fb345b29afa9233"
+    },
+    {
       "bk_id": "BK-900031301322707803718437155186405",
       "title": "GPT-6.3 Astraの音声・動画理解｜利用条件と確認点",
       "category": "",
