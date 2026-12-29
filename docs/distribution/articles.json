@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900078976837551748730147644731242",
+      "title": "興味の薄い話題で何を聞く？｜相手の発言から次の質問を考える方法",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nd41eae81b8cb",
+      "published_at": "2026-12-29T22:52:31+09:00",
+      "image": "media/BK-900078976837551748730147644731242-0584fd93ee4fa23c.jpg",
+      "image_sha256": "0584fd93ee4fa23c3ff974aeea7fad5a8d3670c33931d76297e47355ffa05a5e"
+    },
+    {
+      "bk_id": "BK-900052831863954358345977929808187",
+      "title": "子どものGoogle検索、AIによる概要・AIモード・レンズなしでも画像は探せる？｜学校と家庭向けの提供予定",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n24d5f555cfd6",
+      "published_at": "2026-12-29T22:51:07+09:00",
+      "image": "media/BK-900052831863954358345977929808187-59412daa4a2ba00a.jpg",
+      "image_sha256": "59412daa4a2ba00a3c6b8a3b9c3b94ec4fb7e8a56316e4aa2da067dbf0e9e1a3"
+    },
+    {
       "bk_id": "BK-900034317616183390979188698776118",
       "title": "紙の日報をPlatioで読み取る前に｜不良率と入力項目の確認点",
       "category": "",
