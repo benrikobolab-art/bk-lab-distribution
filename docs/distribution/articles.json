@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900039109590916830725054474071831",
+      "title": "AIに任せていい仕事、止める仕事 — 毎日の記事づくりで決めている線引き",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n90bffc2c479c",
+      "published_at": "2026-12-30T10:29:03+09:00",
+      "image": "media/BK-900039109590916830725054474071831-292db5fa98cd92b5.jpg",
+      "image_sha256": "292db5fa98cd92b5d0ac0ea5160bd8a2a13f314b9e34fb671910ed1b2d8627b1"
+    },
+    {
       "bk_id": "BK-900013262309649706095010142596113",
       "title": "生成AIの私用有料版は7.7％｜無料利用から課金を考えるときの確認点",
       "category": "",
