@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900013262309649706095010142596113",
+      "title": "生成AIの私用有料版は7.7％｜無料利用から課金を考えるときの確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n90f55d4baf5c",
+      "published_at": "2026-12-30T09:31:38+09:00",
+      "image": "media/BK-900013262309649706095010142596113-f0409ef4e276a8a5.jpg",
+      "image_sha256": "f0409ef4e276a8a5c34d2fef79154b11ecdc813198729539513b6a8b618f7c6f"
+    },
+    {
       "bk_id": "BK-900015480204840955121954521000598",
       "title": "iPhoneからiOSアプリを試作・プレビューするには｜Codex Cloudの利用条件と限界",
       "category": "",
