@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900036021381905354867451176346826",
+      "title": "古い業務ソフトを作り直さずAIにつなぐ「ZIZAI」 — 実証では約400行の転記が4時間から確認のみ10分に",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc82c363f85f2",
+      "published_at": "2026-12-30T09:00:34+09:00",
+      "image": "media/BK-900036021381905354867451176346826-c40c95bdb7646a1e.jpg",
+      "image_sha256": "c40c95bdb7646a1e9411ef7fb6e95649b97d31bb206b47e93651fa50c6dc28f5"
+    },
+    {
       "bk_id": "BK-90004048422289956452328552321119",
       "title": "AIに任せる前に「何をしてよいか」を決める — 承認・監査・予算つきエージェント基盤「J Claw」提供開始",
       "category": "",
