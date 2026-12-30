@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900015480204840955121954521000598",
+      "title": "iPhoneからiOSアプリを試作・プレビューするには｜Codex Cloudの利用条件と限界",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n8b66dfd24cc2",
+      "published_at": "2026-12-30T09:29:37+09:00",
+      "image": "media/BK-900015480204840955121954521000598-dfef61eed350a545.jpg",
+      "image_sha256": "dfef61eed350a5454b4d5aad10d9f3c99e1a72438fa142e7ae411501c84ebe0b"
+    },
+    {
       "bk_id": "BK-900036021381905354867451176346826",
       "title": "古い業務ソフトを作り直さずAIにつなぐ「ZIZAI」 — 実証では約400行の転記が4時間から確認のみ10分に",
       "category": "",
