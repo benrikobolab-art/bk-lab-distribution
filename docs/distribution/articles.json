@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900050103334335604904659998899087",
+      "title": "Qwen4をRTX 3080 Tiで実測。生成が速くても、要約は遅くなった",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n1cd542f8214a",
+      "published_at": "2027-01-01T03:52:03+09:00",
+      "image": "media/BK-900050103334335604904659998899087-04debaba1b93a98b.jpg",
+      "image_sha256": "04debaba1b93a98becc549fe7b46d513d86dc3f1c975b35a1146af92fa761c71"
+    },
+    {
       "bk_id": "BK-900062280904566050190127979556527",
       "title": "2027年、AIを使ってまだやったことのないことに挑戦したい",
       "category": "",
