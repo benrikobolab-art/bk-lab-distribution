@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900062280904566050190127979556527",
+      "title": "2027年、AIを使ってまだやったことのないことに挑戦したい",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n01ea2bc41f39",
+      "published_at": "2027-01-01T00:03:49+09:00",
+      "image": "media/BK-900062280904566050190127979556527-8a227dbd7c653d81.jpg",
+      "image_sha256": "8a227dbd7c653d816cf62d7117fc6ed6bc7031104b442a5453282aaa8e9abc5f"
+    },
+    {
+      "bk_id": "BK-900062620539872460859423512969287",
+      "title": "あけましておめでとうございます｜2027年も便利工房ラボをよろしくお願いします",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n215d0a22ba3a",
+      "published_at": "2027-01-01T00:03:26+09:00",
+      "image": "media/BK-900062620539872460859423512969287-fa62a82d5c1297c6.jpg",
+      "image_sha256": "fa62a82d5c1297c6f38c958a0056b3fdf239bbb3767f942203717aa575fe2283"
+    },
+    {
       "bk_id": "BK-900033548085073490876166580017046",
       "title": "Appleの「福袋」は公式じゃない — 公式初売り・楽天の販売店福袋・Amazon初売りの違い",
       "category": "",
