@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900028058114425693990601086114505",
+      "title": "MiniCPM-o 5.5はMacで動く。でも「会話がローカル」と「PC操作がローカル」は別",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nb40ef36887a2",
+      "published_at": "2026-12-31T10:47:23+09:00",
+      "image": "media/BK-900028058114425693990601086114505-1f5056a022c45fed.jpg",
+      "image_sha256": "1f5056a022c45fed2b11937543e7d6cafbfb81a000221c6ae769cfd464f1e0c3"
+    },
+    {
       "bk_id": "BK-900068889767437941043630615064473",
       "title": "黒いバナナ・少し固いパン・しわのある野菜・牛乳とヨーグルト｜保存・期限・傷みの確認法",
       "category": "",
