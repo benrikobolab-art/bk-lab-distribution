@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900069190543796156003579133193221",
+      "title": "毎日AIと記事を回して分かった、人の承認を残す場所",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nf95025517b75",
+      "published_at": "2026-12-31T10:57:29+09:00",
+      "image": "media/BK-900069190543796156003579133193221-3a6f3f199497679f.jpg",
+      "image_sha256": "3a6f3f199497679fd37ff33c3d197eb537ceae7c5a3af85b2d5e51e633fa562f"
+    },
+    {
       "bk_id": "BK-900028058114425693990601086114505",
       "title": "MiniCPM-o 5.5はMacで動く。でも「会話がローカル」と「PC操作がローカル」は別",
       "category": "",
