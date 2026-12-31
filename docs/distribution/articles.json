@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900038053641031322069955454667880",
+      "title": "子どもの自傷に気づいたら、危険物はどう扱う？ 見守り・声かけと緊急時の対応",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n861bbfd0e7ef",
+      "published_at": "2026-12-31T10:41:30+09:00",
+      "image": "media/BK-900038053641031322069955454667880-9d7f3bfae34f5a8a.jpg",
+      "image_sha256": "9d7f3bfae34f5a8aae73e70d3cd6448f815eda25f65cb47120d4d796e50f01ed"
+    },
+    {
+      "bk_id": "BK-900060876499883907788642429094798",
+      "title": "Macのショートカット10選｜Finder・Spotlight・画面操作の基本",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n0d2fa52cd6af",
+      "published_at": "2026-12-31T10:40:38+09:00",
+      "image": "media/BK-900060876499883907788642429094798-01cd38dc7b48fd66.jpg",
+      "image_sha256": "01cd38dc7b48fd665b0e3ee233646a785db98fd38f1216908722082ed648b15d"
+    },
+    {
       "bk_id": "BK-90003676401818517689970375702425",
       "title": "電話に出るAIを会話で作る「nocall.build」正式リリース — ただし今は法人限定、個人事業主は2027年初旬予定",
       "category": "",
