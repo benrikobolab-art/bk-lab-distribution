@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90003676401818517689970375702425",
+      "title": "電話に出るAIを会話で作る「nocall.build」正式リリース — ただし今は法人限定、個人事業主は2027年初旬予定",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n2439509c729c",
+      "published_at": "2026-12-31T10:02:37+09:00",
+      "image": "media/BK-90003676401818517689970375702425-b644e8817a34dc9b.jpg",
+      "image_sha256": "b644e8817a34dc9b5250efc3bedd9cb5b29c25e0e262c15d9a2e51ef6da4c3c4"
+    },
+    {
       "bk_id": "BK-900042392925658963867479438044349",
       "title": "dカードのポイントは1月4日から半分に — d払いなら200円で2ポイントのまま、使わないカードは年会費1,650円の条件も",
       "category": "",
