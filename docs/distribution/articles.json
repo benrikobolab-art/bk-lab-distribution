@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900016064398174735474658511706472",
+      "title": "大雪の前に家族で確認したい、車・自宅・除雪の命を守るチェックリスト",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n76dfc5f9b1b3",
+      "published_at": "2026-12-31T16:10:20+09:00",
+      "image": "media/BK-900016064398174735474658511706472-4ea4ba374576f05d.jpg",
+      "image_sha256": "4ea4ba374576f05d0d748fae01bf07eb3a6b0869216f9436580a0d7baff2420f"
+    },
+    {
       "bk_id": "BK-900069190543796156003579133193221",
       "title": "毎日AIと記事を回して分かった、人の承認を残す場所",
       "category": "",
