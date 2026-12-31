@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90003655549764945893909287684713",
+      "title": "ChatGPTの使い方で見直したい5つの確認点｜指示・データ・出典・設定",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n16b9c13e772f",
+      "published_at": "2027-01-01T05:21:10+09:00",
+      "image": "media/BK-90003655549764945893909287684713-10936d9ca080998a.jpg",
+      "image_sha256": "10936d9ca080998af815b2d0e82e139651c01b57643d3a0308369ef800871a49"
+    },
+    {
+      "bk_id": "BK-90001365839329510718830925402",
+      "title": "PowerPointで2枚目の説明音声を録り直す方法｜再生と切替の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n1f6f83b3c2e5",
+      "published_at": "2027-01-01T05:19:22+09:00",
+      "image": "media/BK-90001365839329510718830925402-f23ffd9c9dd29914.jpg",
+      "image_sha256": "f23ffd9c9dd299142dc607dfe347c82426ea14e3c981e86c30128fa133640a2f"
+    },
+    {
+      "bk_id": "BK-900051354032184832020616331316567",
+      "title": "LINE MUSIC未利用者にも影響した不正ログイン｜公式発表と確認先",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc8bbc33aef84",
+      "published_at": "2027-01-01T05:18:38+09:00",
+      "image": "media/BK-900051354032184832020616331316567-fd87a761b1f5f7b2.jpg",
+      "image_sha256": "fd87a761b1f5f7b2b587d715bdec01cd27c931f1c5d066135baa14868ab1d0e0"
+    },
+    {
       "bk_id": "BK-900050103334335604904659998899087",
       "title": "Qwen4をRTX 3080 Tiで実測。生成が速くても、要約は遅くなった",
       "category": "",
