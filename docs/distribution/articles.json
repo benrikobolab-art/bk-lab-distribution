@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900066734492130653580087138850624",
+      "title": "SBI新生銀行アプリ停止中の振込とATM｜認証方法と振込限度額の確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nd294bd9a60b7",
+      "published_at": "2027-01-01T17:07:47+09:00",
+      "image": "media/BK-900066734492130653580087138850624-a477574ead06ceaa.jpg",
+      "image_sha256": "a477574ead06ceaa4d5abe55d56bd1292fa6d496416eeb840fe7a80fa9a6ddd1"
+    },
+    {
       "bk_id": "BK-900026887921167171005043989364547",
       "title": "Gemini Flashの料金変更、1月から何が変わる？ AI自動化の費用を確認する3つのポイント",
       "category": "",
