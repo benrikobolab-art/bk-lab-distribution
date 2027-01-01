@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-90004903642252008879036050809125",
+      "title": "1月の給与から天引きの表が変わる — 基礎控除62万円が反映され、同じ給与でも所得税が下がる行がある",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ndfcae75fba5a",
+      "published_at": "2027-01-01T10:40:47+09:00",
+      "image": "media/BK-90004903642252008879036050809125-b514f56505bba7e8.jpg",
+      "image_sha256": "b514f56505bba7e8f180e4627de5cf2e48d858408772849c6fdbbaf6eeb87493"
+    },
+    {
       "bk_id": "BK-90003655549764945893909287684713",
       "title": "ChatGPTの使い方で見直したい5つの確認点｜指示・データ・出典・設定",
       "category": "",
