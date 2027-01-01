@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900026192592441496274253364161671",
+      "title": "Qwen4とMuseを比べたら、要約を108秒待っても本文は0字だった",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ncca582ff1a41",
+      "published_at": "2027-01-01T17:08:52+09:00",
+      "image": "media/BK-900026192592441496274253364161671-c832fc672f5952b9.jpg",
+      "image_sha256": "c832fc672f5952b981cfc7fa32c9d91018976536686fa2c915a51047e627ae44"
+    },
+    {
+      "bk_id": "BK-900028324945491842179164587181122",
+      "title": "Windows 11の画面録画・文字抽出・ウィンドウ配置｜ショートカットの使い方とWin＋Shift＋Tの案内の食い違い",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ne83a7a45afd6",
+      "published_at": "2027-01-01T17:08:39+09:00",
+      "image": "media/BK-900028324945491842179164587181122-0a5e6c982f46d6b8.jpg",
+      "image_sha256": "0a5e6c982f46d6b82a694d30c3429d8a8af38c38596a701a7cb9a1ff1624076d"
+    },
+    {
       "bk_id": "BK-900066734492130653580087138850624",
       "title": "SBI新生銀行アプリ停止中の振込とATM｜認証方法と振込限度額の確認点",
       "category": "",
