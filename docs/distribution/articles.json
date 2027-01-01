@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900025230675897159642061374232109",
+      "title": "一人親方が工場でけがをしたら、誰が報告する？ 2027年1月から変わった労災報告のルール",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n5c7cb2ee6183",
+      "published_at": "2027-01-02T08:34:23+09:00",
+      "image": "media/BK-900025230675897159642061374232109-70ca1e2c0fa55024.jpg",
+      "image_sha256": "70ca1e2c0fa5502409822d4b37848d10f786174e9401dc41659cb1d49d1e039a"
+    },
+    {
+      "bk_id": "BK-90005551528465140438681080173666",
+      "title": "佐川は平均約13.8%の値上げ、auひかりは月330円 — 2027年1月から変わる2つの料金",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ne7b360187365",
+      "published_at": "2027-01-02T08:32:54+09:00",
+      "image": "media/BK-90005551528465140438681080173666-8f8003d71db520b9.jpg",
+      "image_sha256": "8f8003d71db520b9a5b1a4268c423aa8735ee17eacb2755da7d32ac0225c29d5"
+    },
+    {
       "bk_id": "BK-900024196576787826884929948838424",
       "title": "Intel Mac版ChatGPT・Codex、1月15日に公式サポート終了。買い替えの前に確認したい3つのこと",
       "category": "",
