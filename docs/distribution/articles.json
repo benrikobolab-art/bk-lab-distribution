@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900026887921167171005043989364547",
+      "title": "Gemini Flashの料金変更、1月から何が変わる？ AI自動化の費用を確認する3つのポイント",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n41fbb7bc47f9",
+      "published_at": "2027-01-01T11:46:48+09:00",
+      "image": "media/BK-900026887921167171005043989364547-d12b64fc0641d8ec.jpg",
+      "image_sha256": "d12b64fc0641d8ecb83c6622ccd04a2343bda9ed2626791421c9d43f5715b985"
+    },
+    {
       "bk_id": "BK-900074014539926204039405305807104",
       "title": "画像編集100回でも顔と文字を保つと謳うQwen-Image-3.5 — アイキャッチの直し直しは減るか",
       "category": "",
