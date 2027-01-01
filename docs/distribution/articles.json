@@ -2,6 +2,33 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900024196576787826884929948838424",
+      "title": "Intel Mac版ChatGPT・Codex、1月15日に公式サポート終了。買い替えの前に確認したい3つのこと",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n13a884ac9d1a",
+      "published_at": "2027-01-02T08:32:42+09:00",
+      "image": "media/BK-900024196576787826884929948838424-6c8b90b9b6649cb6.jpg",
+      "image_sha256": "6c8b90b9b6649cb63e3dae11ad6d054f9d080ce697b5a4fb0f334f22e87cd123"
+    },
+    {
+      "bk_id": "BK-900047229571443332926320063618214",
+      "title": "クレディセゾンの個人情報漏えいのおそれ｜対象情報と公式の確認先",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/na6a21a621393",
+      "published_at": "2027-01-02T08:31:24+09:00",
+      "image": "media/BK-900047229571443332926320063618214-7693799cf06a51e0.jpg",
+      "image_sha256": "7693799cf06a51e0fb8d3d8974436f4272ea81fddd4ac33331bcf35144cbdf71"
+    },
+    {
+      "bk_id": "BK-900014204461590121382790869407371",
+      "title": "Gemini 3.8 Flashの試算とGoogle Cloudの費用が違うときは？ 12ドルと15ドルの架空例で照合",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n5a40ebb971d8",
+      "published_at": "2027-01-02T08:30:45+09:00",
+      "image": "media/BK-900014204461590121382790869407371-5619a8a9f980b0d9.jpg",
+      "image_sha256": "5619a8a9f980b0d9b30071e37b2f29e22dbe0bf49ac3d7e3eda26a4f64a21263"
+    },
+    {
       "bk_id": "BK-900047812857144510056452301167968",
       "title": "Gemini Notebookで資料から漫画を作るには｜Studioの手順と確認点",
       "category": "",
