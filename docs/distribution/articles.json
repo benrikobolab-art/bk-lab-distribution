@@ -2,6 +2,24 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900047812857144510056452301167968",
+      "title": "Gemini Notebookで資料から漫画を作るには｜Studioの手順と確認点",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/nc867c566f41a",
+      "published_at": "2027-01-02T08:28:50+09:00",
+      "image": "media/BK-900047812857144510056452301167968-bba1c493b33956b4.jpg",
+      "image_sha256": "bba1c493b33956b4115106f5853fb5980f194ce6e354990e23c575e5dd3f0b63"
+    },
+    {
+      "bk_id": "BK-900036401613592545470761352716608",
+      "title": "「Officeアプリはどこにも行かない」— Microsoft幹部がAI-native競合を“toys”と呼んだ理由",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/ne9bcc57b6822",
+      "published_at": "2027-01-02T08:27:45+09:00",
+      "image": "media/BK-900036401613592545470761352716608-48c7ba628481107c.jpg",
+      "image_sha256": "48c7ba628481107caa9b1742286447f14332c7c8b66ad024c71f8c61eee5de5b"
+    },
+    {
       "bk_id": "BK-900026192592441496274253364161671",
       "title": "Qwen4とMuseを比べたら、要約を108秒待っても本文は0字だった",
       "category": "",
