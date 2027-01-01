@@ -2,6 +2,15 @@
   "schema_version": 1,
   "articles": [
     {
+      "bk_id": "BK-900037514651198597440369652094782",
+      "title": "学習も分析もオフだったのに、未コミットのコードが送られていた — ChatGPT Desktopの報告を読む",
+      "category": "",
+      "note_url": "https://note.com/benrikobo/n/n17f1bde36809",
+      "published_at": "2027-01-02T08:37:24+09:00",
+      "image": "media/BK-900037514651198597440369652094782-44b78cb46a3d06b6.jpg",
+      "image_sha256": "44b78cb46a3d06b6f035de24911fc67d856cd55fba57780f8c82d5d344d4beab"
+    },
+    {
       "bk_id": "BK-900025230675897159642061374232109",
       "title": "一人親方が工場でけがをしたら、誰が報告する？ 2027年1月から変わった労災報告のルール",
       "category": "",
